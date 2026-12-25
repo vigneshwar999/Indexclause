@@ -1,4 +1,4 @@
-# Phase 0 evidence
+# Research evidence
 
 Collected on 24 December 2026, about 15:15 to 15:45 UTC. Every script only reads: no key, no transaction. They need Node 20+ and `ethers` 6.
 

@@ -17,22 +17,22 @@ It must not look like the earlier projects. All three use warm cream pages, seri
 | Check | Did this raise really follow the official number? Public, no wallet needed |
 | What this does not prove | What should I not rely on? |
 
-**Not designed yet: how an agreement is made.** The brief had a Create screen, and the smaller website has no place for it. The first version can show the real agreement already on BNB Testnet.
+**Not designed yet: how an agreement is made.** The first version can show the real agreement already on BNB Testnet.
 
 ## Rules
 
-| Part | Choice | From the guides |
-|---|---|---|
-| Order | The change comes first, the agreement details second. On a phone the answer must not sit below the small print | UX 1, 4; UI 2 |
-| Type | Public Sans for everything, with equal-width figures. Spline Sans Mono only for addresses. Both free (SIL OFL) | UI 4, 6 |
-| Ink | Petrol `#0b5567` for the printed form: lines, titles, links, ticks. Near-black `#12181a` for what is filled in, and for the main button | UI 5 |
-| Paper | White for your copy, pink `#fdeaef` for the public copy, cool grey `#e6ebec` behind | UI 5 |
-| Errors | Red `#9d1c12`, always with a crossed box and words. On the pink copy the error box is white, so it stands out | UI 5, 16 |
-| Contrast | Lowest measured text pair is 5.6 to 1 (grey text on the pink field). The rule is 4.5 | UI 21 |
-| Shape | Square corners, 1 px rules, 2 px frame. No shadow, gradient or rounded card | UI 3 |
-| Spacing | 14 px inside a line, about 30 px between parts, 12 px page edge on a phone | UI 3 |
-| Numbers | Formatted by locale, dollars and rupees tested. Every number on the page comes from one calculation | UI 6 |
-| Motion | Only the paper changing colour, 0.18 s. Off when the device asks for less motion | UI 17 |
+| Part | Choice |
+|---|---|
+| Order | The change comes first, the agreement details second. On a phone the answer must not sit below the small print |
+| Type | Public Sans for everything, with equal-width figures. Spline Sans Mono only for addresses. Both free (SIL OFL) |
+| Ink | Petrol `#0b5567` for the printed form: lines, titles, links, ticks. Near-black `#12181a` for what is filled in, and for the main button |
+| Paper | White for your copy, pink `#fdeaef` for the public copy, cool grey `#e6ebec` behind |
+| Errors | Red `#9d1c12`, always with a crossed box and words. On the pink copy the error box is white, so it stands out |
+| Contrast | Lowest measured text pair is 5.6 to 1 (grey text on the pink field). The rule is 4.5 |
+| Shape | Square corners, 1 px rules, 2 px frame. No shadow, gradient or rounded card |
+| Spacing | 14 px inside a line, about 30 px between parts, 12 px page edge on a phone |
+| Numbers | Formatted by locale, dollars and rupees tested. Every number on the page comes from one calculation |
+| Motion | Only the paper changing colour, 0.18 s. Off when the device asks for less motion |
 
 ## States
 

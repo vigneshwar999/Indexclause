@@ -13,8 +13,11 @@ jobs:
         with: { node-version: 22 }
       - run: npm ci --ignore-scripts
         working-directory: tools/proof
-      - run: node record-month.cjs --send
+      - name: Prove and record new months
         working-directory: tools/proof
+        run: |
+          if [ -z "$APP_ID" ] || [ -z "$APP_SECRET" ] || [ -z "$RECORDER_KEY" ]; then echo "::notice::Not set up yet. Add the three secrets to switch this job on."; exit 0; fi
+          node record-month.cjs --send
         env: { APP_ID: '${{ secrets.PRIMUS_APP_ID }}', APP_SECRET: '${{ secrets.PRIMUS_APP_SECRET }}', RECORDER_KEY: '${{ secrets.RECORDER_KEY }}' }
       - name: Keep the new proof
         run: |

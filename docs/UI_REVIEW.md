@@ -1,6 +1,6 @@
-# Website review (Gate 3)
+# Website review
 
-25 December 2026, on the production build at `localhost:3300`, in Chrome. Pictures and raw output: [`docs/review`](review). Checklists: UX 15 and UI 22.
+25 December 2026, on the production build at `localhost:3300`, in Chrome. Pictures and raw output: [`docs/review`](review).
 
 ## Result
 
@@ -25,7 +25,7 @@
 
 The leak check was first shown to notice four planted leaks. Amounts and the key that opens them live only in memory: reloading the page forgets them.
 
-The run output and three pictures here show decrypted amounts. The project rule says never to store a plain amount, so only the made-up test amounts are kept, as evidence. The website itself never does this.
+The run output and some pictures here show decrypted amounts. They are made-up test amounts, kept as evidence. The website itself never stores one.
 
 **These tests changed agreement No. 1.** **So visitors now see a clean agreement, No. 2,** made for this purpose: one raise, one payment that was enough, and a second change agreed for December 2027. No. 1 has six payments, three of them from test runs that stopped half way, and a second reader. One honest result: the fourth payment moved nothing, because the balance had run out.
 

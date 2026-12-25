@@ -43,7 +43,7 @@ The Check page needs no wallet. Your browser reads the chain and checks Primus's
 
 Change one number in a proof and [three checks fail](docs/review/check-forged-1440.png). Every transaction is listed in [EVIDENCE.md](docs/EVIDENCE.md).
 
-It works on a phone too:
+At phone width:
 
 ![Home, the public copy and the checks on a phone](docs/images/6-phone.png)
 

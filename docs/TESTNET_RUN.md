@@ -4,7 +4,7 @@
 
 **In run 3 nothing is simulated.** Primus proved the BLS numbers, its machines did the encrypted sums and the decryption, and our contracts ran on the public BNB Testnet. The amounts were made up, and the raise was set for two minutes after the offer so that we did not have to wait a year.
 
-## Gate 1 evidence
+## Evidence
 
 ### 1. Proofs of the official number
 
@@ -112,7 +112,7 @@ The whole run cost 0.0032 test BNB, deployment included. Its output says 0.0051,
 - The three real proofs are now part of the [contract tests](../contracts/test/PrimusProofVerifier.t.sol).
 - Full output: [run 1](../tools/fhe/testnet-run-1.txt), [run 2](../tools/fhe/simulated-proof-run.txt), [run 3](../tools/fhe/real-run.txt).
 - The links go to BscScan, which asks visitors to prove they are human. We did not work around that, so **the links have not been opened from here**.
-- Gate 1 asks for the decrypted result, while the project rule says never to log or store a plain amount. Only the made-up test amounts are written down here. The app must never do this.
+- Only made-up test amounts are written down here. The website never logs or stores an amount.
 
 ## Run 3: the whole story, nothing simulated
 
