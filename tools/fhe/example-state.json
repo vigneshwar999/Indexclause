@@ -1,0 +1,63 @@
+{
+  "steps": {
+    "landlord offers": {
+      "ok": true,
+      "tx": "0xe86136e4a3907a829fa13e5007f0101c05c1a5f6282c219ac73e3d9810144ddd",
+      "block": 150533928
+    },
+    "tenant reads the amount before signing": {
+      "ok": true,
+      "tx": "0xa58b1b4b880226c41c37608e44b48b9628abf77838f8b560b14ceea3301bb99c"
+    },
+    "tenant signs": {
+      "ok": true,
+      "tx": "0xc63d6ff94d801050181bf95c38f0ecab16df7175af124ba66bb340f5f153eb5e",
+      "block": 150533955
+    },
+    "raise": {
+      "ok": true,
+      "tx": "0xf4efcb61af5036adedbe22ac6868c4adb90c58d9aed215791a359727fe5eba77",
+      "block": 150534193
+    },
+    "tenant reads the new amount": {
+      "ok": true,
+      "tx": "0x46e82b74d72e2f0a20e5d8d55914287e943a76331c6cc34c3e191504a4307186"
+    },
+    "tenant gets test dollars": {
+      "ok": true,
+      "tx": "0xe8bb1e4c589bbf924f376f34d2fce530368eda784df62605b0d7cbc492259a39",
+      "block": 150534231
+    },
+    "tenant lets the agreement move them": {
+      "ok": true,
+      "tx": "0x13e00ab9c17f3cdc8867f4b10344ed4c7f10d2817594f5327e6dfefdd9f4851a",
+      "block": 150534243
+    },
+    "tenant pays": {
+      "ok": true,
+      "tx": "0x181d8703bc0db1cb444d45de4e76ca0ff9aa616d7996df2639a19023e2c6903d",
+      "block": 150534256
+    },
+    "landlord reads: was it enough?": {
+      "ok": true,
+      "tx": "0x6ec765ba58c7b3def7cc51271767bfc67129cf0035cd3d897b58ff233026e8be"
+    }
+  },
+  "asked": {
+    "landlord offers": {
+      "tx": "0xd12ad8f47d0f1910599b77bef853b09b44b442fcc70628535751a1f81ebcee54"
+    },
+    "tenant reads the amount before signing": {
+      "tx": "0xa58b1b4b880226c41c37608e44b48b9628abf77838f8b560b14ceea3301bb99c"
+    },
+    "tenant reads the new amount": {
+      "tx": "0x46e82b74d72e2f0a20e5d8d55914287e943a76331c6cc34c3e191504a4307186"
+    },
+    "landlord reads: was it enough?": {
+      "tx": "0x6ec765ba58c7b3def7cc51271767bfc67129cf0035cd3d897b58ff233026e8be"
+    }
+  },
+  "dueAt": 1798201259,
+  "nextAt": 1829692800,
+  "id": "2"
+}

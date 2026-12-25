@@ -1,0 +1,11 @@
+{
+  "name": "spike-c-fhe",
+  "private": true,
+  "type": "module",
+  "description": "Throwaway spike: encrypt an amount, compute the CPI raise, decrypt it. ethers v6 only.",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@primuslabs/fhetransform-sdk": "0.4.7",
+    "ethers": "6.15.0"
+  }
+}

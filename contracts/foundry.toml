@@ -1,0 +1,33 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["node_modules"]
+solc = "0.8.28"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+bytecode_hash = "none"
+isolate = true
+fs_permissions = [{ access = "read", path = "./test/fixtures" }, { access = "read-write", path = "./cache" }]
+no_match_path = "test/fork/*"
+
+[fuzz]
+runs = 2000
+
+[invariant]
+runs = 64
+depth = 80
+fail_on_revert = false
+
+[profile.fork]
+no_match_path = "none"
+match_path = "test/fork/*"
+
+[fmt]
+line_length = 110
+
+[lint]
+lint_on_build = false

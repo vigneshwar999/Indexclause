@@ -1,0 +1,42 @@
+{
+ "credit": "A genuine Primus App ID proof, published by github.com/airishGuy/PolicyPin (fixtures/gate0). It is about a public help page, not BLS.",
+ "proof": {
+  "recipient": "0x0000000000000000000000000000000000000000",
+  "request": {
+   "url": "https://support.grammarly.com/api/v2/help_center/en-us/articles/360049189071.json",
+   "header": "",
+   "method": "GET",
+   "body": ""
+  },
+  "reponseResolve": [
+   {
+    "keyName": "title",
+    "parseType": "",
+    "parsePath": "$.article.title"
+   },
+   {
+    "keyName": "updated_at",
+    "parseType": "",
+    "parsePath": "$.article.updated_at"
+   },
+   {
+    "keyName": "body_sha256",
+    "parseType": "",
+    "parsePath": "$.article.body"
+   }
+  ],
+  "data": "{\"updated_at\":\"2026-12-24T06:23:55Z\",\"SHA256($.article.body)\":\"28051d3f66a819215a857a9778c100ed2f6bd5aea5933882cb021e55cda927bf\",\"title\":\"About Grammarly refunds\"}",
+  "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$.article.title\",\"reveal_id\":\"title\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.article.updated_at\",\"reveal_id\":\"updated_at\"},{\"op\":\"SHA256\",\"field\":\"$.article.body\",\"reveal_id\":\"body_sha256\"}]",
+  "timestamp": 1798121713216,
+  "additionParams": "{\"algorithmType\":\"proxytls\"}",
+  "attestors": [
+   {
+    "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+    "url": "https://primuslabs.xyz"
+   }
+  ],
+  "signatures": [
+   "0x1534968f7234bb30ed88c09b8d9482d871a0b299b2fde85f99432051b96c5c142e2412efbaf979721bc7dd87e6f09fbffab2ee1aedab803b16e526753a1e12ab1b"
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+[LOCAL SIMULATION] ok   tenant reads the amount before signing: $2,000.00
+[LOCAL SIMULATION] ok   raising early is refused: NotDueYet
+[LOCAL SIMULATION] public: 336040 / 324122 private to the two parties: $2,073.54
+[LOCAL SIMULATION] ok   same sum in plain maths: $2,073.54
+[LOCAL SIMULATION] ok   a stranger cannot read it: NotAllowed
+[LOCAL SIMULATION] ok   the encrypted check says the payment covered the rent
+[LOCAL SIMULATION] ok   landlord received $2,073.54
+[LOCAL SIMULATION] ok   auditor reads that one
+[LOCAL SIMULATION] ok   but not the starting amount: NotAllowed
+[LOCAL SIMULATION] ok   October 2025 is stored as not published
+exit 0

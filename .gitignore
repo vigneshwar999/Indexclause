@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+node_modules/
+out/
+cache/
+coverage/
+.next/
+dist/
+broadcast/
+*.log
+out-cov/
+cache-cov/
+# Primus's SDK saves decryption secret keys here
+.cache/
+# Which test run did what. Public hashes only, but each run is its own
+rehearsal-state.json
+# Private working notes
+CLAUDE.md
+.claude/
+private/
+docs/BUILD_PROMPT.md
+docs/UX.md
+docs/UI.md
+docs/PRIMUS_NOTE_DRAFT.md
+docs/SPIKES.md
+docs/RESEARCH.md

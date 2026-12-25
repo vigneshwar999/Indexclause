@@ -1,0 +1,16 @@
+USE mcl::BN_SNARK1
+  34s ok   landlord offers 0xe86136e4a3907a829fa13e5007f0101c05c1a5f6282c219ac73e3d9810144ddd
+  34s      this is agreement No. 2
+  41s ok   tenant reads the amount before signing (matches the plain sum)
+  47s ok   tenant signs 0xc63d6ff94d801050181bf95c38f0ecab16df7175af124ba66bb340f5f153eb5e
+  47s      the raise is due in 101 s
+  78s      the raise is due in 70 s
+ 109s      the raise is due in 40 s
+ 140s      the raise is due in 8 s
+ 154s ok   raise 0xf4efcb61af5036adedbe22ac6868c4adb90c58d9aed215791a359727fe5eba77
+ 166s ok   tenant reads the new amount (matches the plain sum)
+ 172s ok   tenant gets test dollars 0xe8bb1e4c589bbf924f376f34d2fce530368eda784df62605b0d7cbc492259a39
+ 177s ok   tenant lets the agreement move them 0x13e00ab9c17f3cdc8867f4b10344ed4c7f10d2817594f5327e6dfefdd9f4851a
+ 183s ok   tenant pays 0x181d8703bc0db1cb444d45de4e76ca0ff9aa616d7996df2639a19023e2c6903d
+ 190s ok   landlord reads: was it enough? (matches the plain sum)
+ 190s done. Agreement No. 2

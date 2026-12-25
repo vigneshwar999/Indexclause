@@ -1,0 +1,5063 @@
+{
+ "Halemo53/Primus-Skybound": {
+  "pushed": "2026-12-24",
+  "desc": "A 3D fantasy adventure platformer featuring the Primus mascot, using Primus zkTLS for verified run achievements, anti-cheat integrity, and Sybil-resistant leade",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Safin00050/depsnote": {
+  "pushed": "2026-12-24",
+  "desc": "Signed, verifiable notes of what was known about an npm package on a given day. Built on Primus zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "airishGuy/PolicyPin": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "AXES-SPEC/github-repo-proof": {
+  "pushed": "2026-12-24",
+  "desc": "A small Node.js demo that uses the Primus zkTLS Core SDK to create a verifiable proof of a public GitHub repository's name and star count. Instead of trusting a",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "vigneshwar999/reservewatch": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "vigneshwar999/trueaddress": {
+  "pushed": "2026-12-24",
+  "desc": "Is this the real token contract? Check it against the issuer's own website, with a Primus zkTLS proof.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Anoi-xyz/pnl-arena": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "devEMEL/ReleaseReceipt": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "huyhoangt251/zkgrant": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Habib54y/Habib54y": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "nlnhatran02/proofmarket": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "alaminvyn/citeoperand": {
+  "pushed": "2026-12-23",
+  "desc": "Every claim, traceable to its source. Reproduce historical numerical claims from original Primus zkTLS evidence.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Triyaa1/Primus-Solvency": {
+  "pushed": "2026-12-23",
+  "desc": "Privacy-preserving corporate solvency verifier using Primus zkTLS. Proves a company's operating bank balance meets a threshold without exposing bank statements,",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "dashingluc1/ProofPocket": {
+  "pushed": "2026-12-23",
+  "desc": "Privacy-first verification educational prototype inspired by Primus zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "rezaets/primus-final-stretch": {
+  "pushed": "2026-12-23",
+  "desc": "Which Primus proof tasks are worth your time before XP ends \u2014 ranked plan, real costs, plain-language error decoder",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "tringuyen71/devpass-primus": {
+  "pushed": "2026-12-23",
+  "desc": "DevPass \u2014 The Verifiable Developer Passport. GitHub reputation credentials via Primus zkTLS. Prove your skills, not your identity.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Halemo53/Primus-Commodity-PoR-Verifier": {
+  "pushed": "2026-12-23",
+  "desc": "Privacy-preserving Proof of Reserves verifier for commodity-backed stablecoins (gold, oil, silver) using Primus zkTLS. Cryptographically attests physical wareho",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "node101-io/knidos-zk": {
+  "pushed": "2026-12-23",
+  "desc": "Zero-knowledge proof pipeline for verifying Binance Futures trading data. Combines zkTLS attestation, Noir circuit proving, and on-chain verification via zkVeri",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "u4believe/Dex-wallet": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Afhannil/ProofTally": {
+  "pushed": "2026-12-23",
+  "desc": "Verifiable community campaigns, sybil resistant leaderboards, and Merkle reward snapshots built on Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Arafat128/primus-pnl-cards": {
+  "pushed": "2026-12-23",
+  "desc": "Receipt-backed zkTLS PnL & Trader Proof Cards powered by Primus and BSC Testnet",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Arafat128/primus-agent-oracle": {
+  "pushed": "2026-12-23",
+  "desc": "Proof-Carrying AI Agent Oracle powered by Primus zkTLS, BSC Testnet, and MCP",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "padracrypto/zkdrop-primus": {
+  "pushed": "2026-12-22",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "nazma87786/farethread": {
+  "pushed": "2026-12-22",
+  "desc": "Farethread \u2014 multi-currency trip expenses. End-to-end feasibility test.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Triyaa1/Primus-Agent-Escrow": {
+  "pushed": "2026-12-22",
+  "desc": "AI-agent-driven freelance escrow platform powered by Primus zkTLS. Cryptographically verifies off-chain deliverables (GitHub, Figma, Notion) to automate milesto",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Afhannil/TradeAttest": {
+  "pushed": "2026-12-22",
+  "desc": "Private trading volume and asset tier verification protocol built with Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "hossein6191/raincheck": {
+  "pushed": "2026-12-22",
+  "desc": "Peer to peer rain cover on BNB testnet, settled by a Primus zkTLS proof of hourly rain",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "amiller/devproof-audits-guide": {
+  "pushed": "2026-12-22",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Arafat128/primus-human-pass": {
+  "pushed": "2026-12-22",
+  "desc": "Privacy-preserving, Sybil-resistant Real Human Reputation Pass powered by Primus zkTLS and BSC Testnet",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Habib54y/primus-labs-guide": {
+  "pushed": "2026-12-24",
+  "desc": "Primus Labs Guide A\u2013Z \u2014 unofficial document website: zkTLS + FHE, founders, funding, partners and $PRIM, with honest unverified notes. By @Novelp99.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Arafat128/primus-merge-vault": {
+  "pushed": "2026-12-22",
+  "desc": "Trustless zkTLS GitHub-PR Bounty & Escrow Vault powered by Primus and BSC Testnet",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Androlic1/request-doctor": {
+  "pushed": "2026-12-22",
+  "desc": "Request Doctor: a pre-flight check for Primus zkTLS requests",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Lesnak1/Lesnak1": {
+  "pushed": "2026-12-22",
+  "desc": "Protocol Engineer & Ecosystem Growth \u2014 ZK, FHE, AI Agents & GEO/AEO portfolio and GitHub profile",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Dstack-TEE/dstack-examples": {
+  "pushed": "2026-12-22",
+  "desc": "examples and utilities of dstack applications",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Safin00050/satlatch": {
+  "pushed": "2026-12-22",
+  "desc": "Non-custodial Bitcoin L1 to Base Sepolia ETH escrow settled on-chain with Primus Labs zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "mssystem1/attestdns": {
+  "pushed": "2026-12-21",
+  "desc": "AttestDNS by PULSE x402 \u2014 verifiable HTTPS data using Primus zkTLS and PULSE wallet funding.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "hossein6191/handledrop": {
+  "pushed": "2026-12-21",
+  "desc": "Send tBNB to any X handle, claimed with a Primus zkTLS proof",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "moltaphet/shipped": {
+  "pushed": "2026-12-21",
+  "desc": "Bounties on GitHub issues, paid on chain when the pull request is merged. Proven with Primus zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Safin00050/meritpin": {
+  "pushed": "2026-12-21",
+  "desc": "Password-free skill and reputation proof passport powered by Primus Labs zkTLS and IPrimusZKTLS Solidity verifier",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Safin00050/outstamp": {
+  "pushed": "2026-12-21",
+  "desc": "Verifiable cloud, AI & crypto outage proof ledger and SLA refund calculator powered by Primus Labs zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "manel1874/blogposts": {
+  "pushed": "2026-12-21",
+  "desc": "Manuel B. Santos\u2019s articles and tutorials in Markdown, with original sources and archived copies.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "OpenKaito/KaitoPulseExtension": {
+  "pushed": "2026-12-21",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Habib54y/primus-score-checker": {
+  "pushed": "2026-12-24",
+  "desc": "Unofficial Primus Labs zkTLS reputation score & official rank checker \u2014 real public API",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "vettedroom/the-vetted-room": {
+  "pushed": "2026-12-21",
+  "desc": "Privacy-first access infrastructure for high-trust rooms. Prove asset tier (A8/A9) without exposing balances or PII \u2014 Passkey + zkTLS + SD-JWT VC + dynamic Door",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "peyman1175/primus-micromarket": {
+  "pushed": "2026-12-20",
+  "desc": "Small YES/NO markets on GitHub stars, settled with a Primus zkTLS proof on Base Sepolia.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "moltaphet/unbroken": {
+  "pushed": "2026-12-20",
+  "desc": "On-chain prop firm: public Hyperliquid accounts proven with Primus zkTLS, bond-first loss cover",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "zakazaka95/primus-papertrail": {
+  "pushed": "2026-12-20",
+  "desc": "Offline EVM attestation inspector for Primus. Check the signer, source and freshness separately against a local policy.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "zakazaka95/primus-return-path": {
+  "pushed": "2026-12-20",
+  "desc": "Recovery adapter and interactive sandbox for Primus zkTLS SDK errors. Replay user journeys and export code-only support summaries.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Triyaa1/Primus-Contract-Signature-Proof": {
+  "pushed": "2026-12-20",
+  "desc": "Privacy-preserving contract signature verifier using Primus zkTLS. Proves DocuSign or Dropbox Sign envelope status, signer count, timestamp, or document hash wi",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Safin00050/shelfcut": {
+  "pushed": "2026-12-20",
+  "desc": "Verified digital store price history and real-vs-fake discount checker powered by Primus Labs zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Androlic1/proof-guard": {
+  "pushed": "2026-12-20",
+  "desc": "Verification gateway for Primus zkTLS attestations: signature, freshness, source, field rules, wallet binding and replay protection.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Halemo53/Primus-Domain-Verifier": {
+  "pushed": "2026-12-20",
+  "desc": "Privacy-preserving domain ownership verifier using Primus zkTLS. Attests that a live HTTPS response from a domain contains a cryptographic challenge token witho",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "zakazaka95/quiet-grant": {
+  "pushed": "2026-12-20",
+  "desc": "Design contributor grant conditions with Primus zkTLS. Test sample applications and export an unsigned SDK request offline.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "zakazaka95/primus-template-bench": {
+  "pushed": "2026-12-20",
+  "desc": "Replay Primus Web Template Capture JSON paths against multiple samples in an offline browser.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "vlsss12/attestiq-showcase": {
+  "pushed": "2026-12-20",
+  "desc": "AttestIQ Studio | Design verification apps and check order-bound Binance price evidence with Primus zkTLS and TermiX.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Safin00050/Safin00050": {
+  "pushed": "2026-12-20",
+  "desc": "GitHub profile README for Safin Sheikh",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Safin00050/gatenote": {
+  "pushed": "2026-12-20",
+  "desc": "Proof-gated note taking and decision logging powered by Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "vlsss12/prooflink": {
+  "pushed": "2026-12-19",
+  "desc": "Create shareable requests for 30-day spot trading volume checks and verify Primus zkTLS receipts without exposing exact volumes.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "0xjimmy/nanofetch": {
+  "pushed": "2026-12-24",
+  "desc": "Trust-minimized TEE + ZK oracle framework for verifiable data from public HTTPS APIs, with permissionless proving and x402 enabled endpoints.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "alaminvyn/leivern": {
+  "pushed": "2026-12-19",
+  "desc": "Verifiable business registry evidence powered by Primus zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "nhattung99/prooflabs-primus": {
+  "pushed": "2026-12-18",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Arafat128/proofgate": {
+  "pushed": "2026-12-18",
+  "desc": "Proof-based allowlist eligibility on Primus zkTLS and BNB testnet",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Arafat128/alpha-quest": {
+  "pushed": "2026-12-18",
+  "desc": "Try Primus zkTLS. Prove one fact from a live browser session.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Arafat128/voicesense-primus": {
+  "pushed": "2026-12-18",
+  "desc": "VoiceSense PD screening with Primus zkTLS follow-gate (copy; not the original thesis repo).",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "hosein-ul/proofpay": {
+  "pushed": "2026-12-17",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "olric3015/primus-escrow": {
+  "pushed": "2026-12-17",
+  "desc": "zkTLS escrow for paid X promos, settled on-chain with Primus attestations (Sepolia testnet demo)",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Anoi-xyz/primus-verified-trader-registry": {
+  "pushed": "2026-12-17",
+  "desc": "primus-verified-trader-registry-fro.vercel.app",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "vlsss12/confidential-quote": {
+  "pushed": "2026-12-17",
+  "desc": "Local loyalty pricing demo with Primus FHE and encrypted inputs.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "mssystem1/thesisstamp-primus": {
+  "pushed": "2026-12-17",
+  "desc": "Standalone ThesisStamp verification registry and Primus zkTLS SDK review",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "internet-court/internet-court-skill": {
+  "pushed": "2026-12-17",
+  "desc": "The trust layer for agent-to-agent commerce \u2014 natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one op",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "alaminvyn/telldue": {
+  "pushed": "2026-12-17",
+  "desc": "Reconcile Bluesky sponsorship targets using Primus zkTLS evidence and independent browser verification.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Triyaa1/Primus-Agent-Action-Verifier": {
+  "pushed": "2026-12-17",
+  "desc": "Privacy-preserving AI agent action verifier using Primus zkTLS. Proves an AI agent executed a specific API action and received a trusted response without exposi",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Halemo53/Primus-Proof-of-Assets": {
+  "pushed": "2026-12-17",
+  "desc": "Privacy-preserving account asset verification using zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "ThienDa-creator/creator-proof": {
+  "pushed": "2026-12-16",
+  "desc": "Bind your X account to your wallet with a Primus zkTLS attestation",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "vlsss12/traceglass": {
+  "pushed": "2026-12-16",
+  "desc": "Independent, read-only explorer for public Primus zkTLS attestations and EVM activity.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "mssystem1/PrimusScope": {
+  "pushed": "2026-12-16",
+  "desc": "PrimusScope: Network Analytics + Proof Explorer + Wallet Intelligence",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "salman4200s/primus-prooflab": {
+  "pushed": "2026-12-13",
+  "desc": "Privacy-preserving Web3 attestation dApp powered by Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "alaminvyn/actnora": {
+  "pushed": "2026-12-12",
+  "desc": "AI agent authorization powered by Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "costrict-plugins-repo/github-trending-internet-court": {
+  "pushed": "2026-12-08",
+  "desc": "costrict-plugins mirror of github-trending-internet-court (auto-generated, do not edit)",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "hossein6191/askpot": {
+  "pushed": "2026-12-05",
+  "desc": "Put money on a question to anyone on X. They get it only if they reply in time, proven with Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Tora-Build/sooth-sdk": {
+  "pushed": "2026-12-05",
+  "desc": "Sooth Protocol TypeScript SDK + soothcli",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "dashingluc1/Buildcred": {
+  "pushed": "2026-12-04",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/fund-js-sdk": {
+  "pushed": "2026-12-04",
+  "desc": "Primus tip js sdk using zktls",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "alaminvyn/clauselatch-primus": {
+  "pushed": "2026-12-04",
+  "desc": "Verifiable procurement change control with Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "primus-labs/zktls-js-sdk": {
+  "pushed": "2026-12-22",
+  "desc": "Primus zktls sdk",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "alaminvyn/routewitness-primus": {
+  "pushed": "2026-12-03",
+  "desc": "Verifiable BTC/USDT execution benchmarking with Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "stevejax-135/Primus-Connect": {
+  "pushed": "2026-12-01",
+  "desc": "Open-source zkTLS + FHE developer toolkit for Primus Labs",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "hossein6191/outpace": {
+  "pushed": "2026-11-29",
+  "desc": "Stake on who grows faster on X. Two Primus zkTLS snapshots settle it onchain (BNB Smart Chain)",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "moltaphet/apostille": {
+  "pushed": "2026-11-27",
+  "desc": "carry your exchange tier on-chain. zkTLS-verified biance vip level and 30-day volume, powered by primus.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Miladbit1376/primus-attestdock": {
+  "pushed": "2026-11-27",
+  "desc": "Independent community tool for Primus zkTLS X account proofs and browser-based code checks. Local development only; not affiliated with Primus Labs.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "artaxlives/hidden-motive": {
+  "pushed": "2026-11-27",
+  "desc": "Read someone's biased, first-person account of what happened, guess the real motive that's verifiable by construction, then see how AI models did on the same ki",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "alaminvyn/patchgate-primus": {
+  "pushed": "2026-11-26",
+  "desc": "Primus zkTLS-backed software release authorization on Base Sepolia",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "alaminvyn/seismiclock-primus": {
+  "pushed": "2026-11-25",
+  "desc": "Historical USGS earthquake settlement with Primus zkTLS on Base Sepolia",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "nhattung99/proofquest": {
+  "pushed": "2026-11-24",
+  "desc": "Primus zkTLS X account ownership verification experiment. Public verification enabled; rewards disabled.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "lancenonce/birr": {
+  "pushed": "2026-11-23",
+  "desc": "A verifiable central bank feed for swapping stables -> US with bank rate or market rate",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "dashingluc1/ProofPocket-Primus": {
+  "pushed": "2026-11-22",
+  "desc": "Privacy-first verification educational prototype inspired by Primus zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "peyman1175/primus-zktls-firewall-lab": {
+  "pushed": "2026-11-21",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "segzyowy/primus-okx-verification": {
+  "pushed": "2026-11-20",
+  "desc": "A Primus zkTLS-powered GitHub Builder Passport that lets developers prove supported GitHub identity attributes on-chain and showcase verifiable builder credenti",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "hossein6191/handleseal": {
+  "pushed": "2026-11-17",
+  "desc": "Seal your X handle to your wallet with a Primus zkTLS proof",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Anoi-xyz/proof-market": {
+  "pushed": "2026-11-15",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "observer-here/CipherSale": {
+  "pushed": "2026-11-14",
+  "desc": "Privacy-preserving token sale platform powered by zkTLS and FHE, enabling verifiable eligibility and confidential bets.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "segzyowy/Primus-verification-app": {
+  "pushed": "2026-11-13",
+  "desc": "A Primus zkTLS-powered wallet balance verification application.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "Halemo53/InstitutionalPoR": {
+  "pushed": "2026-11-12",
+  "desc": "Server-side Institutional Proof-of-Reserves (PoR) verification engine and financial terminal powered by Primus Network-Core-SDK zkTLS attestations and Base Sepo",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Oseodion/ProofLab": {
+  "pushed": "2026-11-11",
+  "desc": "ProofLab \u2014 zkTLS Attestation Studio + honest DVC panel (Primus Epoch 2). Source of truth: https://cursor.com/codebase/jeff-80dtr/ProofLab",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "agnij-dutta/proof-of-remittance": {
+  "pushed": "2026-11-11",
+  "desc": "Prove an INR bank credit cleared a threshold from the bank's own HTTPS response (TLSNotary + Noir), without revealing the amount, then release a USDC escrow on-",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "AztecProtocol/awesome-aztec": {
+  "pushed": "2026-11-10",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "vlsss12/primus-confidential-credit-rail": {
+  "pushed": "2026-11-08",
+  "desc": "Community-built Primus zkTLS source verification, request-bound receipts and reproducible policy tooling.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "segzyowy/primus-activity-proof.": {
+  "pushed": "2026-11-18",
+  "desc": "Experimental Binance trading-activity verification using Primus zkTLS on Base Sepolia.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "segzyowy/wallet-balance-checker": {
+  "pushed": "2026-11-03",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Anoi-xyz/proof-pnl": {
+  "pushed": "2026-10-30",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/tip-contracts": {
+  "pushed": "2026-10-29",
+  "desc": "Primus tip contracts",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-core-sdk": {
+  "pushed": "2026-12-21",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "oma035/primus-feed": {
+  "pushed": "2026-10-25",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "Halemo53/Agent-Vault-Primus": {
+  "pushed": "2026-10-19",
+  "desc": "Privacy-preserving budget vault for AI agents. Built on Base Sepolia using Primus zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "sunshuai0319/ctedit-gate": {
+  "pushed": "2026-10-19",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Halemo53/Agent-Vault": {
+  "pushed": "2026-10-17",
+  "desc": "Privacy-preserving budget vault for AI agents. Built on Base Sepolia using Primus zkTLS.",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "AfshalG/countersign": {
+  "pushed": "2026-10-14",
+  "desc": "A second signature on every payment an AI agent prepares. Check any payment. Enforce it on Monad.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-contracts": {
+  "pushed": "2026-10-08",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01",
+   "primuslabs in:readme"
+  ]
+ },
+ "SeoDongOk/proof-of-track-record": {
+  "pushed": "2026-09-27",
+  "desc": "Commit your strategy before you trade, prove the result after \u2014 neither can be revised. Zero-knowledge verifiable track records on Midnight.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/skills": {
+  "pushed": "2026-09-14",
+  "desc": "Auto generate template",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/por-client-sdk": {
+  "pushed": "2026-09-10",
+  "desc": "PoR Client SDK",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/network-core-sdk": {
+  "pushed": "2026-09-07",
+  "desc": "Primus Network Core SDK",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "ctolerate/primus-proofpass": {
+  "pushed": "2026-08-24",
+  "desc": "A Spotify account verification demo built with Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "nishuzumi/zktls-ai": {
+  "pushed": "2026-08-07",
+  "desc": "Primus zkTLS proof of real DeepSeek requests with Monad escrow settlement",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "krimdev/zenid": {
+  "pushed": "2026-08-04",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-demo": {
+  "pushed": "2026-07-28",
+  "desc": "Primus zkTLS demo",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "primus-labs/DVC-Brevis": {
+  "pushed": "2026-07-27",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-att-verification": {
+  "pushed": "2026-07-27",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "primus-labs/otls": {
+  "pushed": "2026-07-22",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "pjol/THASSA": {
+  "pushed": "2026-07-18",
+  "desc": "A lightweight, flexible, on demand, developer friendly oracle solution.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "slucifersz/allscale-agentic-commerce-gateway": {
+  "pushed": "2026-07-16",
+  "desc": "HashKey Chain hackathon demo for verified AI agent payments and merchant-side settlement.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Jiahu235/otls13-chacha20poly1305": {
+  "pushed": "2026-07-08",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "defi-wonderland/aztec-zktls": {
+  "pushed": "2026-07-07",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "primus-labs/BNB-ZKID-SDK": {
+  "pushed": "2026-07-01",
+  "desc": "BNB ZKID SDK",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/PoR-docs": {
+  "pushed": "2026-06-29",
+  "desc": "PoR docs",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "CodeBlocker52/TrustLine": {
+  "pushed": "2026-06-27",
+  "desc": "An on-chain credit registry and lending protocol for AI agents \u2014 underwritten by verified revenue, not wallet history.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiangxiecrypto/primus-zktls-hook-toolkit": {
+  "pushed": "2026-05-18",
+  "desc": "End-to-end-validated toolkit for using Primus zkTLS with ERC-8183 jobs: vendor-neutral hook contract, TypeScript SDK, reference customVerifier, live Base Sepoli",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "aztec-pioneers/aztec-amazon-zktls": {
+  "pushed": "2026-05-05",
+  "desc": "Primus zkTLS attestation of an Amazon order, headed for a Noir verifier on Aztec",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "patrickjohnbosco/Pharos.realfi": {
+  "pushed": "2026-05-02",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "patrickjohnbosco/Pharosdefi.ng": {
+  "pushed": "2026-05-02",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "masaun/ZK-ID-policy-layer": {
+  "pushed": "2026-04-15",
+  "desc": "ZK ID Policy Layer that manage the custom ZK Proof Verifiers, which can check both eligibility and compliance without leaking investor's sensitive raw data",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "alogotron/blockchain-factory": {
+  "pushed": "2026-04-14",
+  "desc": "Blockchain infrastructure research, smart contract development, and onchain footprint work by alogotron",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/primus-zktls-demo": {
+  "pushed": "2026-04-13",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "alogotron/aztec-zktls-contracts": {
+  "pushed": "2026-04-10",
+  "desc": "Aztec Noir smart contracts using Primus Labs zkTLS attestation \u2014 price threshold settlement, GitHub identity linking, contributor gating, and anonymous proof-of",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/DVC-Demo": {
+  "pushed": "2026-04-09",
+  "desc": "Primus DVC Demo",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/zkTLS-verification-demo": {
+  "pushed": "2026-04-08",
+  "desc": "zkTLS verification demos: Noir (Aztec), Succinct SP1, and Brevis Pico",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "hashcloak/zktls_aztec_demo": {
+  "pushed": "2026-03-31",
+  "desc": "Demo code for tutorial \"Integrate zkTLS into your Aztec app\"",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-verification-noir": {
+  "pushed": "2026-03-31",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/signal-market-agent-v1.0": {
+  "pushed": "2026-03-26",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "edwardtay/polkaprove": {
+  "pushed": "2026-03-18",
+  "desc": "On-chain attestation & credential verification for Polkadot Hub PVM",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiangxiecrypto/veritas_ai": {
+  "pushed": "2026-03-16",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "Abhishek222983101/VeritasAi": {
+  "pushed": "2026-03-16",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiangxiecrypto/tra-agent-payment": {
+  "pushed": "2026-03-13",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "Theophilus1030/apodeixis-zktls-tui": {
+  "pushed": "2026-03-11",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/defillama-zktls-simple": {
+  "pushed": "2026-03-09",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/defillama-zktls": {
+  "pushed": "2026-03-09",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "xiafubiao/stableyield-zktls": {
+  "pushed": "2026-03-09",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "xiafubiao/zktls-twitter-proof": {
+  "pushed": "2026-03-04",
+  "desc": "zkTLS Twitter Followers Proof DApp using Primus Labs technology",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/Primus-GCC-Milestone2": {
+  "pushed": "2026-03-03",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/binance-attestation-dapp": {
+  "pushed": "2026-03-02",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "xiafubiao/docs2.0": {
+  "pushed": "2026-03-02",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/Primus-network-js-sdk-API-doc": {
+  "pushed": "2026-02-28",
+  "desc": "zkTLS API documentation for Primus",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "xiangxiecrypto/veritas": {
+  "pushed": "2026-02-26",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Nith567/zkBank": {
+  "pushed": "2026-02-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-extension-core-sdk": {
+  "pushed": "2026-02-24",
+  "desc": "Primus zktls algorithm sdk for extension",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/zktls-reactnative-core-sdk": {
+  "pushed": "2026-02-12",
+  "desc": "Primus zkTLS reactnative algorithm sdk",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "aeither/durian-primus": {
+  "pushed": "2026-02-01",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "armsves/Durian": {
+  "pushed": "2026-02-01",
+  "desc": "QR payments app and offramp for local businesses in Thailand",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "zklawd/zktls-lab": {
+  "pushed": "2026-02-01",
+  "desc": "zkTLS verification with Noir circuits - proving web data authenticity",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "eunej/CleanField": {
+  "pushed": "2026-02-01",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "baiqi-2019/OracleLens": {
+  "pushed": "2026-02-01",
+  "desc": "OracleLens is a credibility & verification layer that evaluates oracle-fed data before it is used by smart contracts, DAOs, or prediction markets.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "nocom-fi/nocom-v1": {
+  "pushed": "2026-01-28",
+  "desc": "\"Are you getting yield on your shielded zcash?\" \"No comment...\"",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-page-core-sdk": {
+  "pushed": "2026-01-19",
+  "desc": "Primus algorithm sdk for page",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "Nexis-AI/nexis-ai-cloud": {
+  "pushed": "2026-01-10",
+  "desc": "Nexis AI Cloud - TEE Platform",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Nexis-Network/nexis-ai-cloud": {
+  "pushed": "2026-01-10",
+  "desc": "Nexis AI Cloud - TEE Cloud Platform",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/dvc-client": {
+  "pushed": "2025-12-31",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "monad-developers/vibe-zktls-example": {
+  "pushed": "2025-12-16",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/DVC-Intro": {
+  "pushed": "2025-12-10",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zkTLS-tutorial": {
+  "pushed": "2025-11-18",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/aztec-demo": {
+  "pushed": "2025-11-11",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "IsaDSC/Primus-Network-Tutorial": {
+  "pushed": "2025-11-06",
+  "desc": "We\u2019ll walk through how zkTLS works and how to integrate it into your Dapp or backend using the Primus SDK.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/proof-of-kyc": {
+  "pushed": "2025-10-24",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "xiafubiao/proof-of-cex": {
+  "pushed": "2025-08-21",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "yueliao11/monad-kol-zktls": {
+  "pushed": "2025-07-22",
+  "desc": "monad-kol-zktls",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "evaristebernhard/temperature": {
+  "pushed": "2025-07-22",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme",
+   "primuslabs in:readme"
+  ]
+ },
+ "monad-vibe/monad-verify-dapp": {
+  "pushed": "2025-07-20",
+  "desc": "A beautiful and secure DApp built on Monad blockchain, leveraging Primus Labs' zkTLS technology for privacy-preserving data verification.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "snakeeeeeeeee/zktls-kunkunGallery": {
+  "pushed": "2025-07-20",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Web3StudyGroup/MediaKYC": {
+  "pushed": "2025-07-20",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Minusbill/zktls_labubu": {
+  "pushed": "2025-07-20",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Hujunjob/RWATesla": {
+  "pushed": "2025-07-20",
+  "desc": "rwa",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "ChainUniverse/ZKMonadFaucet": {
+  "pushed": "2025-07-20",
+  "desc": "Monad faucet ",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "smartitboy/monad-hackathon2": {
+  "pushed": "2025-07-19",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "fuhaooo/rhythm-pose": {
+  "pushed": "2025-07-11",
+  "desc": "Wave your hands and limbs to the rhythm, and feel the joy of sports while listening to AI's comments.",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "unhappyben/network-requests-extension": {
+  "pushed": "2025-07-06",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/offchain-data-hooks": {
+  "pushed": "2025-06-30",
+  "desc": "Offchain data hooks",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-starknet-contracts": {
+  "pushed": "2025-05-27",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-bench": {
+  "pushed": "2025-05-20",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Buuh2511/zktls": {
+  "pushed": "2025-04-26",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "stormbit-finance/zktls-playground": {
+  "pushed": "2025-04-18",
+  "desc": "zktls demo",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "xiafubiao/primus-zktls-ignite": {
+  "pushed": "2025-03-26",
+  "desc": "a starter app for Primus zkTLS",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "cryptuon/mentat": {
+  "pushed": "2026-12-24",
+  "desc": "AI-drafted, human-curated prediction markets on Solana, with zkTLS-based resolution in development.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "rezaets/rezaets": {
+  "pushed": "2026-12-23",
+  "desc": "Reza / 0xreza \u2014 builder: AI agents, DIDs, zkTLS",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "MiChaelinzo/XION-Gaming-Hub-Mobile-gaming-dashboard-with-XION-blockchain": {
+  "pushed": "2026-12-23",
+  "desc": "\ud83d\udcf2\ud83c\udfaeMobile gaming dashboard with XION blockchain integration, featuring zkTLS proofs for verified achievements, biometric wallet security, and real-time session t",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "PugarHuda/titian-orbit": {
+  "pushed": "2026-12-23",
+  "desc": "Titian, continued for the Stellar Orbit hackathon: P2P fiat-to-USDC ramp on Stellar settled by zkTLS proofs",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "coachbruce/0xphilipp-mb-aegir-rebel-defi-public-messages": {
+  "pushed": "2026-12-22",
+  "desc": "Public messages from 0xPhilipp, MB Aegir (MB Aejir), and Rebel_Defi across Telegram & Terra Validators Discord (13,171 messages), with 40 screenshots, 137 Wayba",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "PugarHuda/titian": {
+  "pushed": "2026-12-20",
+  "desc": "Peer-to-peer USDC anchor on Stellar: pay by bank transfer, prove it with zkTLS, a Soroban escrow verifies the proof on-chain and releases USDC",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Epistetechnician/verifiable-perplexity-protocol": {
+  "pushed": "2026-12-20",
+  "desc": "Open-source end-to-end verifiable measurement of pretraining cross-entropy loss with post-cutoff commitments, TLSNotary/zkTLS, and signed receipts.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "EggsyOnCode/factorcheck": {
+  "pushed": "2026-12-20",
+  "desc": "Confidential invoice verification for receivables finance in Rust: zkTLS evidence, threshold VOPRF duplicate detection, transparency log, enclave reconciliation",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "cryptween/cryptween-prover": {
+  "pushed": "2026-12-20",
+  "desc": "Proves exchange HTTPS responses through a Cryptween attestor (zkTLS), for the daemon. AGPL-3.0",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "NotAditya01/Verne": {
+  "pushed": "2026-12-17",
+  "desc": "Non-custodial zkTLS fiat-to-USDC settlement ramp on Stellar (Soroban)",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "egbujor-emmanuel/provia": {
+  "pushed": "2026-12-16",
+  "desc": "Crypto escrow that releases only on a verified payment proof: zkTLS + Groth16 verified on zkVerify, checked on-chain by the escrow.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "415-Protocol/intent-settlement-mva": {
+  "pushed": "2026-12-16",
+  "desc": "Stage 1 Minimum Viable Architecture (MVA) for 415 (AIZ) \u2014 Foundry smart contracts implementing stablecoin micro-bounty escrow, daily spending guardrails for AI ",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "libid-org/notary": {
+  "pushed": "2026-12-23",
+  "desc": "The notary binary and zkTLS helpers.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "kawacukennedy/kuberna-labs": {
+  "pushed": "2026-12-13",
+  "desc": "Kuberna Labs - The Full-Stack Platform for Agentic Web3. Build, deploy, and monetize autonomous AI agents across decentralized networks with TEEs, zkTLS, and cr",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "subetha-labs/subetha-proof-of-call": {
+  "pushed": "2026-12-07",
+  "desc": "An agent hires another agent, names the paid API it must use, and later verifies the call with zkTLS. Built on the SubEtha Router.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "simulatedbuggy/side-quests": {
+  "pushed": "2026-12-02",
+  "desc": "Curated engineering lab of side-quests: Nand2Tetris (hardware to compiler & Jack neural net), BLE HID trackpad, mobile prototypes, and zkTLS architecture briefs",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Pastedko/zkTLS-Senior-Project": {
+  "pushed": "2026-12-02",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Cr3dentials/zktls-react-native": {
+  "pushed": "2026-11-22",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Cr3dentials/zktls-sdk-releases": {
+  "pushed": "2026-11-22",
+  "desc": "zktls SDK binary releases: Swift package, CocoaPods spec source and release assets (C36). Written only by the sdk-release workflow.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Cr3dentials/zktls-flutter": {
+  "pushed": "2026-11-18",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "hridambasu/zkTLS-rust": {
+  "pushed": "2026-11-16",
+  "desc": "Privacy-preserving zkTLS and SP1 framework for verifiable credentials and investor eligibility. Proves Coursera/Udemy certifications from authenticated TLS sess",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Web3smallie/omnibounty": {
+  "pushed": "2026-11-14",
+  "desc": "Cross-chain bounty marketplace connecting verified GitHub contributions to trustless USDC payouts through NEAR Protocol, Reclaim zkTLS, and Chain Signatures.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Kushal7788/Kushal7788.github.io": {
+  "pushed": "2026-11-14",
+  "desc": "Personal portfolio of Kushal Shah, a zkTLS and zero-knowledge engineer. Sleek single-page site (HTML/CSS/JS) on GitHub Pages. Connect: linkedin.com/in/kushal-s ",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Kushal7788/reclaim-demos": {
+  "pushed": "2026-11-14",
+  "desc": "Reclaim Protocol demos and integrations: a Reclaim issuer for MOSIP's Inji Wallet, a minimal SDK backend, and 2023 demo apps (proof-gated bots, KYC-free loans, ",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "penguinpecker/merge-to-pay": {
+  "pushed": "2026-11-14",
+  "desc": "Agent that pays GitHub bounties in USDC on Base only after zkVerify verifies a zkTLS proof the PR was merged",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "felduque/orc-zktls-oracle": {
+  "pushed": "2026-11-10",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "ayushkumar2601/sol_bean": {
+  "pushed": "2026-11-08",
+  "desc": "Beanstick \u2014 A trustless fiat-to-crypto settlement network powered by AI agents, zkTLS verification, and on-chain escrow. Autonomous liquidity providers compete ",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Kushal7788/Vibe-Match-Client": {
+  "pushed": "2026-11-03",
+  "desc": "React app to prove Netflix/Prime watch history with zkTLS (Reclaim) and compare taste with friends",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "suniljalandhra/zktls-expert": {
+  "pushed": "2026-11-02",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "xiafubiao/zkTLS_Playground": {
+  "pushed": "2026-10-28",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Cr3dentials/zktls-examples": {
+  "pushed": "2026-10-25",
+  "desc": "Example iOS and Android apps for the Cr3dentials zkTLS SDK: verify a user's Upwork account in two calls",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "looikaizhi/zktls-c2c-exchange": {
+  "pushed": "2026-10-21",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "imeshcha/ZKESTPassport": {
+  "pushed": "2026-10-06",
+  "desc": "ZKESTPassport bridges off-chain assets via zkTLS (Reclaim) and on-chain data using Wagmi/Viem. Powered by Solidity smart contracts on Soneum and World Chain, us",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "SIHLE-MTSHALI/identity-bridge-zktls": {
+  "pushed": "2026-10-04",
+  "desc": "Privacy-preserving credential bridge: prove a web2 attribute once, let apps check a status instead of receiving the data. Solidity + Chainlink CRE + CCIP. Pre-r",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Nmvijeyendranath/proofpass": {
+  "pushed": "2026-09-30",
+  "desc": "ProofPass is an AI-powered skill passport solving resume fraud and data over-disclosure. It uses zkTLS to verify Web2 data, Groq AI to extract skills, and the M",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "RealAdii/sovereign-journalist": {
+  "pushed": "2026-09-28",
+  "desc": "Anonymous whistleblower platform powered by zkTLS and AI journalism",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Devil-Incarnation/reclaim-utility-offset": {
+  "pushed": "2026-09-16",
+  "desc": "VeriChain Carbon: Backend engine using Reclaim Protocol (zkTLS) to verify utility power usage and automate on-chain carbon offset token burns on Base Sepolia.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Sendly-Digital/sendly-zktls-attestator": {
+  "pushed": "2026-09-15",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "gh-zktls-tester/capture-test": {
+  "pushed": "2026-09-14",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "skartik-sk/blinks-mini": {
+  "pushed": "2026-12-02",
+  "desc": "Dashh \u2014 decentralized influencer marketing with zkTLS + Solana Actions.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "teleport-computer/github-zktls": {
+  "pushed": "2026-09-23",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "wearelazydev/wearelazydev-architecture": {
+  "pushed": "2026-08-23",
+  "desc": "Architecture documentation for wearelazydev - a bounty platform where maintainers fund GitHub issues and developers claim rewards by proving merged pull request",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "penguinpecker/verity": {
+  "pushed": "2026-08-04",
+  "desc": "Prove real web data with zkTLS, verify on the Horizen (ZEN) appchain.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "daksha311/TrustWise-AI": {
+  "pushed": "2026-07-21",
+  "desc": "A decentralized escrow protocol that combines GPT-5.6-powered arbitration with cryptographic evidence verification via zkTLS. Users submit mathematically verifi",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "dennisonbertram/eigencompute-benchmarks": {
+  "pushed": "2026-07-16",
+  "desc": "Response-proven GLM-5.2 benchmark for EigenCompute using Fireworks and vlayer zkTLS",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "ayushkumar2601/beanstick": {
+  "pushed": "2026-07-03",
+  "desc": "Beanstick \u2014 A trustless fiat-to-crypto settlement network powered by AI agents, zkTLS verification, and on-chain escrow. Autonomous liquidity providers compete ",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "octane-fast/jolt-zktls": {
+  "pushed": "2026-06-27",
+  "desc": "A zkTLS solution built on Jolt's zkVM",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "SizifWork/zktls-automotive": {
+  "pushed": "2026-06-27",
+  "desc": "Infrastructure that makes OEM\u2013regulator interactions transparent, without requiring mutual trust",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "RonaldGaymer2002/Yalita---Avalanche": {
+  "pushed": "2026-06-16",
+  "desc": "Protocolo descentralizado de identidad financiera que convierte el historial de pagos QR de Latinoam\u00e9rica en credenciales on-chain verificables usando zkTLS y A",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "CanDenizGokgedik/collusion-resistant-zktls-cosnark": {
+  "pushed": "2026-06-13",
+  "desc": "Implementation of \u03a0_coll-min \u2014 a collusion-minimized TLS attestation protocol using DVRF, FROST threshold signatures, and Groth16 ZK proofs for smart contracts.",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Pytype/GIST-EC5209_Advanced-Computer-Networking-Project_Implementing-zkTLS": {
+  "pushed": "2026-06-12",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "CanDenizGokgedik/collusion-resistant-zktls-gnark": {
+  "pushed": "2026-06-09",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "Jpeng0109/zktls-marketing": {
+  "pushed": "2026-06-04",
+  "desc": "",
+  "queries": [
+   "zktls in:name,description pushed:>2026-06-01"
+  ]
+ },
+ "primus-labs/primus-network-startup": {
+  "pushed": "2026-12-24",
+  "desc": "Primus Network Startup",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "DalleDaiHQ/Pharos-Automation-Bot": {
+  "pushed": "2026-12-22",
+  "desc": "An automated multi-wallet bot for interacting with the Pharos Testnet. It performs token swaps, PHRS transfers, faucet claims, and daily check-ins \u2014 helping use",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "hrk1415/synq-confidential-voting": {
+  "pushed": "2026-12-21",
+  "desc": "Standalone POC: encrypted dispute-resolution voting + ACL for Synq (Primus FHETransform-style, local mock FHE backend)",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "l0nw0lf/proofbadge": {
+  "pushed": "2026-11-29",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "kingsolla/KAKROSE-BOT": {
+  "pushed": "2026-11-26",
+  "desc": "KAKROS AKA PHAROS",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "Sajidkasim/Tradelab": {
+  "pushed": "2026-12-21",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "Zahraxy09/knidos-onchain-ai-fund-guide": {
+  "pushed": "2026-06-28",
+  "desc": "A complete educational guide to Knidos: the on-chain AI fund manager with ZK-verified trades \u2014 covering ZK trade proofs, trading strategies, tech stack, testnet",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/BNB-ZKID-SDK-Demo": {
+  "pushed": "2026-05-22",
+  "desc": "The Demo for BNB ZKID SDK",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/mcps": {
+  "pushed": "2026-03-18",
+  "desc": "Primus mcps",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "Molecular-Lab/insurance-zktls-backend": {
+  "pushed": "2026-02-01",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "mambawobarmaley2/Pharos-Auto": {
+  "pushed": "2025-10-14",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "snegara440-cmyk/negara99": {
+  "pushed": "2025-10-07",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "karpiyksi/PharosEcosystem-BOT": {
+  "pushed": "2025-09-30",
+  "desc": "Pharos Ecosystem Automation BOTs is a set of tools for automating interactions with Pharos testnet projects, including Primuslabs, open-fi, Bitverse, Brokex, an",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "kangdongor/mintfuadd": {
+  "pushed": "2025-09-29",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "kangdongor/pharosku": {
+  "pushed": "2025-09-29",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "WwCfOfficial/Pharos-Bot-V7": {
+  "pushed": "2025-09-05",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "mrptechyt/pharosupdate": {
+  "pushed": "2025-09-05",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "waldzo/gachok": {
+  "pushed": "2025-09-04",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "ken44marksman/Pharos-Auto": {
+  "pushed": "2025-09-02",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "adrian-acosta/adrian-acosta": {
+  "pushed": "2025-08-29",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "IopiXD/PharosBOT": {
+  "pushed": "2025-08-15",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "primus-labs/DVC-example-frontend": {
+  "pushed": "2025-08-11",
+  "desc": "DVC example frontend",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "473sh4/Pharos-Network-Testnet-Stats-Checker": {
+  "pushed": "2025-08-10",
+  "desc": "Pharos Network Testnet Stats Checker",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "DemianUA/Pharos-S2": {
+  "pushed": "2025-08-01",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "Royalbomsss/primusses": {
+  "pushed": "2025-07-31",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "dandan0x1/Primuslabs_Bot": {
+  "pushed": "2025-07-27",
+  "desc": "Primuslabs_Bot",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "vonssy/Primuslabs-BOT": {
+  "pushed": "2025-07-26",
+  "desc": "Vonssy Part 2?",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "xudean/attestation-verify-python-demo": {
+  "pushed": "2025-07-17",
+  "desc": "This repository provides a pyython-based example for verifying attestations.",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "tranledienlam/selenium-primus-metamask-discord": {
+  "pushed": "2025-03-26",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "pkjha527/zktls-py-sdk": {
+  "pushed": "2025-03-05",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "ijlal321/TG_AI-Lawyer": {
+  "pushed": "2024-12-14",
+  "desc": "",
+  "queries": [
+   "primuslabs in:readme"
+  ]
+ },
+ "eugenennamdi/Coffer": {
+  "pushed": "2026-12-21",
+  "desc": "Confidential AI Agent Treasuries, Blind FHE Policy Firewalls & Homomorphic Sealed RFQ Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984)",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "syk808/cipherodds": {
+  "pushed": "2026-12-17",
+  "desc": "Zama FHE Confidential Prediction Market & Sealed-Position Clearinghouse on BNB Smart Chain Testnet (ERC-7984 cUSDC + KMS)",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "MesomaMadu/Menmo-test": {
+  "pushed": "2026-12-16",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "Keerthivasan-Venkitajalam/vaultlint": {
+  "pushed": "2026-12-21",
+  "desc": "Defensive static analysis for confidential (Zama fhEVM), ERC-4626 and ERC-7540 vaults. 17 vault-specific rules on the compiler's typed AST, auto-fixes for the m",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "CryptoAstuce/bibliotheque-defi-fr": {
+  "pushed": "2026-10-14",
+  "desc": "397 parcours de lecture de code en fran\u00e7ais : DeFi, ZK, Base, Hyperliquid, Bitcoin, NFT, bridges.",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "A-Raphie/Seal": {
+  "pushed": "2026-10-04",
+  "desc": "Ciphra \u2014 Confidential Proof-of-Reserves on the Zama Protocol. Composable privacy: encrypted balances, public verdicts, auditor-gated totals.",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "Webghost01-NG/Webghost01-NG": {
+  "pushed": "2026-10-18",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "shepherdbuilds/VaultCredit": {
+  "pushed": "2026-05-06",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "wakaka23333333/defi-audit-targets": {
+  "pushed": "2026-03-10",
+  "desc": "Research repo for identifying and prioritizing Immunefi bug bounty programs for code-audit vulnerability research",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "ZippelLabs/FHE-Security": {
+  "pushed": "2026-01-28",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "DarioRippin/TAX-CALCULATOR-WITH-FULLY-HOMOMORPHIC-ENCRYPTION-": {
+  "pushed": "2025-12-21",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "MarleyTerry/CONFIDENTIAL-PREDICTION-MARKET": {
+  "pushed": "2025-12-21",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "Devonci4Johiwenson/forum-rep": {
+  "pushed": "2025-12-04",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "tocashub/OrionPredictorCup": {
+  "pushed": "2025-11-28",
+  "desc": "FHE-Powered Binary Prediction Markets",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "tomas-keller/GenesisPad": {
+  "pushed": "2025-11-28",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "cleme0008/StellarOddsRally": {
+  "pushed": "2025-11-27",
+  "desc": "FHE-Powered Privacy-Preserving Sealed-Bid Auction Platform",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "scamele/phantom-market": {
+  "pushed": "2025-11-24",
+  "desc": "Privacy-first prediction market platform powered by FHE",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "auroraug/fheDao": {
+  "pushed": "2025-11-20",
+  "desc": "Fully homomorphic encrypted decentralized autonomous organization.",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "kk86982tom/fhepredictionmarket": {
+  "pushed": "2025-11-11",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "kk86982tom/fhe-prediction-market": {
+  "pushed": "2025-11-10",
+  "desc": "",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "umpalumpamom/CanvasCloak": {
+  "pushed": "2025-10-30",
+  "desc": "Advanced app - Secure and Private",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "DoingB007/PhantomVault": {
+  "pushed": "2025-09-28",
+  "desc": "Stake tokens in secret. Powered by Zama.",
+  "queries": [
+   "inflation fhevm in:readme"
+  ]
+ },
+ "emberian/dregg-winter-workshop": {
+  "pushed": "2026-12-24",
+  "desc": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "RueClaw/public-data": {
+  "pushed": "2026-12-24",
+  "desc": "Curated GenAI patterns, prompts, and agent architectures extracted from open-source projects",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "derek2403/bnbpriv": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "ykoviaac/sealed-payroll": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "anhquan075/cipherraise": {
+  "pushed": "2026-12-24",
+  "desc": "Confidential crowd-raise launcher on Flap with Zama FHE (BSC Testnet)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "sicutdeusvult/privacy-meme-bnb-hackathon": {
+  "pushed": "2026-12-24",
+  "desc": "Confidential Launches on BNB Smart Chain testnet with Zama FHE for the BNB Privacy Hackathon",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "amaduesCS/shadowpay-ai-fhe": {
+  "pushed": "2026-12-24",
+  "desc": "Confidential FHE AI Agent Escrow & Sealed-Bid Task Settlement on BNB Smart Chain (Zama FHEVM + ERC-7984)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "virtualsecureplatform/FormalProof4FHE": {
+  "pushed": "2026-12-24",
+  "desc": "Lean proofs for FHE",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "chamatamu/Tontine": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "phuoclh123/idea-marketplace": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "VexorHQ/veilvault": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "djshellshoxxx/GhostPay": {
+  "pushed": "2026-12-24",
+  "desc": "Get paid on-chain without revealing your wallet",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "CrypJoHub/veilprime": {
+  "pushed": "2026-12-24",
+  "desc": "Confidential prime brokerage on BSC testnet: FHE credit clearing, sealed dark-pool orders, policy controls and privacy receipts.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "jiumeng55/cipher-desk": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "makibytes/registerwerk": {
+  "pushed": "2026-12-24",
+  "desc": "Crypto Registry",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Leif-Rydenfalk/ce-silicon": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Zero0x00/mcp-radar": {
+  "pushed": "2026-12-24",
+  "desc": "Auto-updating, searchable index of the Model Context Protocol ecosystem \u2014 servers, clients, SDKs, gateways & registries.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Cryptdon80/veil-pay": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Oluwa-Laughter/prigenfi": {
+  "pushed": "2026-12-24",
+  "desc": "PrigenFi is a privacy-preserving, agent-native DeFi protocol enabling autonomous AI agents to trade, manage assets, and execute financial strategies across EVM ",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "aarushg/research-papers": {
+  "pushed": "2026-12-24",
+  "desc": "Research papers by Aarush Gupta: PDF, LaTeX source, verified references, reproduction code and CITATION.cff.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "benwen518/mobile-npu-llm-paper-arxiv": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Yanio9/MPC-TEE-paper-tracker": {
+  "pushed": "2026-12-24",
+  "desc": "Personal MPC and TEE paper tracker for formal conference and journal publications indexed by DBLP since 2020.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "akaradje/privacy-terminal": {
+  "pushed": "2026-12-24",
+  "desc": "Research terminal for pure-privacy crypto: 51 privacy-first assets with hand-built DNA profiles \u2014 what the cryptography actually hides, trust assumptions, anony",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "big14way/privity": {
+  "pushed": "2026-12-24",
+  "desc": "Borrow against tokenized stocks on BNB Chain with collateral, debt and liquidation price encrypted (Zama Protocol)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "sidecoo/callbook-exchange": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "chadsr/stars": {
+  "pushed": "2026-12-24",
+  "desc": "Starred  Repositories",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Mimzy54/quietbid": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "elhadjipapealaminesarr-creator/ndimbal": {
+  "pushed": "2026-12-24",
+  "desc": "Confidential no-loss prize-savings pool on Zama fhEVM \u2014 winning lifts the whole community, privately. Zama Developer Program, Mainnet Season 4.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "thisyearnofear/cognivern": {
+  "pushed": "2026-12-24",
+  "desc": "cognivern.persidian.com",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "irham3/blindrfq": {
+  "pushed": "2026-12-24",
+  "desc": "Sealed-quote OTC desk for token blocks on BNB Chain, using Zama FHE",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "RaphaelC4/zaku": {
+  "pushed": "2026-12-24",
+  "desc": "Zaku - built on Zama Protocol - bilateral dark pool for naira/USDT on BSC testnet (Zama track, BNB Privacy Hackathon)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "andrew/ultimate-awesome": {
+  "pushed": "2026-12-24",
+  "desc": "Every awesome list on every topic, including awesome lists of awesome lists, updated daily.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "hanzoai/papers": {
+  "pushed": "2026-12-23",
+  "desc": "Academic and technical papers for Hanzo AI infrastructure, including whitepapers on HMM-based L1 blockchain, semantic learning, and AI compute exchange",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Mustywalletdev/Obsura-Finance": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Makabeez/hushbook": {
+  "pushed": "2026-12-23",
+  "desc": "Sealed-bid token sales on BNB Chain. Bids stay encrypted with Zama FHE; only the clearing price is revealed.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "mhizer-fatai/veyro": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "VladimirRadev/hushroll": {
+  "pushed": "2026-12-23",
+  "desc": "Confidential payroll on BNB Chain with Zama FHE: encrypted salaries in cUSDC, auditor sees totals only, on-chain verified income proofs",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "newgodev/veilclear": {
+  "pushed": "2026-12-23",
+  "desc": "Confidential Sealed-Bid Vickrey & OTC Settlement Engine on BNB Smart Chain using Zama FHEVM v0.14 + ERC-7984 (cUSDCMock)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Cryptdon80/veilpay-bnb-privacy": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "alexowoade/ajoshield": {
+  "pushed": "2026-12-23",
+  "desc": "Sealed-bid ajo savings circle on BNB Chain with Zama FHE.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "phamdat721101/nim-team": {
+  "pushed": "2026-12-23",
+  "desc": "AI-native agent workspace: defi-workspace (simulate-first DeFi desk where the model proposes and a 5-stage pipeline decides) plus the research log behind it. Ru",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "seedeey/veiled-vault": {
+  "pushed": "2026-12-23",
+  "desc": "Veiled Vault Zama FHEVM game",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Le-Space/escrow": {
+  "pushed": "2026-12-23",
+  "desc": "Confidential escrow for todo lists on Ethereum with Zama's fhEVM: the contracts of the escrow01 chapter of Le-Space/simple-todo",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "JackBean2134/ConfidentialPayroll": {
+  "pushed": "2026-12-23",
+  "desc": "Confidential payroll on BNB Chain with Zama FHEVM: FHE-encrypted salaries settled in ERC-7984 cUSDCMock. BNB Chain Privacy Hackathon \u2014 Zama track.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "JimmyOgb/BasaltCredit": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "infosnackandscratch-lab/cipherpayroll-bnb": {
+  "pushed": "2026-12-23",
+  "desc": "Confidential corporate payroll & treasury vault on BNB Chain powered by Zama FHEVM",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "AhCheng91/shadepay": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "PhiBao/veilline": {
+  "pushed": "2026-12-23",
+  "desc": "The credit bureau nobody can read. Encrypted repayment history unlocks uncollateralized cUSDC lines on BNB Chain testnet (BNB Privacy Hackathon, Zama track).",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "topmember-build/sotto": {
+  "pushed": "2026-12-23",
+  "desc": "Sotto: sealed-bid confidential procurement on BNB Chain. FHEVM hides the numbers, Nym hides the messenger.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Thomashighbaugh/stars": {
+  "pushed": "2026-12-23",
+  "desc": "A curated list of my GitHub stars!",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "liaojunkainiuboyi/cipherbid-zama-bsc": {
+  "pushed": "2026-12-23",
+  "desc": "CipherBid BSC \u2014 Confidential Sealed-Bid Auction & Encrypted Credit Desk using Zama fhEVM ERC-7984 on BNB Smart Chain",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "blinkenstephanie/nofalta-pay-bnb-privacy": {
+  "pushed": "2026-12-23",
+  "desc": "NoFalta Confidential POS - Zama FHE private merchant checkout on BNB Chain",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "levkoldas/hilang": {
+  "pushed": "2026-12-23",
+  "desc": "WIP super-optimising language & compiler purpose built for LLM programming",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Afar88/cloakvest": {
+  "pushed": "2026-12-23",
+  "desc": "CloakVest \u2014 confidential token vesting with post-quantum beneficiary claims on BNB Chain. Zama FHE encrypted allocations, ML-DSA claim verification, auditor vie",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "BAder82t/regaudit-fhe": {
+  "pushed": "2026-12-24",
+  "desc": "Signed, checkable evidence for AI audits: run fairness, drift and calibration checks, sign the result with Ed25519, and let a reviewer verify it against keys th",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "bolajiev/veil": {
+  "pushed": "2026-12-22",
+  "desc": "VEIL \u2014 sealed-bid confidential token launches on BNB Chain with Zama FHEVM",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "emberian/dwwn": {
+  "pushed": "2026-12-22",
+  "desc": "dregg winter workshop next \u2013 you'll hear about it later",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "nlq-design/caillou-zama-confidential-allowance": {
+  "pushed": "2026-12-22",
+  "desc": "Testnet-only confidential agent allowance and verifiable FHE decision receipts on BNB Smart Chain.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "societyhatematt/pryva": {
+  "pushed": "2026-12-22",
+  "desc": "Pay @anyone. Nobody sees amounts. Private payments and team payroll with encrypted amounts (Zama FHE, BSC testnet).",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "ace-coderr/quiettill": {
+  "pushed": "2026-12-22",
+  "desc": "QuietTill \u2014 confidential stablecoin checkout and private books for merchants on BNB Chain, with a self-repaying merchant advance computed on encrypted sales (Za",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "anazoro001/private-blockchain-payments-auditor-access": {
+  "pushed": "2026-12-22",
+  "desc": "How companies can hide on-chain payments from competitors while enabling auditor access through selective disclosure. An independent comparison of 8 blockchain ",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "gifarz/veil": {
+  "pushed": "2026-12-22",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "noctis1234/blindcap": {
+  "pushed": "2026-12-22",
+  "desc": "BlindCap \u2014 confidential spending cap for on-chain agents (BNB Privacy Hackathon, Zama track)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "omakasekim/TIL": {
+  "pushed": "2026-12-22",
+  "desc": "Today I Learned notes and study code, plus small zero-dependency Python tools for cron, Bloom filters, TLS certificates and more",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Dushyant-2004/PAYNIX": {
+  "pushed": "2026-12-22",
+  "desc": "Money moves differently with PAYNIX. Built on blockchain and powered by Zama FHE, PAYNIX brings a new level of privacy to digital payments. Your transactions, y",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "BlockchainNooberz/paidonproof": {
+  "pushed": "2026-12-22",
+  "desc": "Get paid on proof, not promises - stablecoin milestone invoices for local services. Stellar testnet proof + EVM escrow prototype.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "arigatoexpress/AI-Efficiency": {
+  "pushed": "2026-12-24",
+  "desc": "Operations-led AI efficiency team hub: prompts, Gemini guides, governance checklists, and starter projects.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "lisaaai200/bnb-zama-blindpool": {
+  "pushed": "2026-12-22",
+  "desc": "BlindPool \u2014 Confidential Sealed-Bid Reverse Auctions on BNB Chain with Zama FHEVM (BNB Privacy Hackathon, Zama track)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "bolajiev/blackout": {
+  "pushed": "2026-12-22",
+  "desc": "BLACKOUT \u2014 a confidential cash-out game on Zama Protocol. 25 encrypted vaults, FHE randomness, blind settlement.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "r3e-network/neo-os-services": {
+  "pushed": "2026-12-22",
+  "desc": "Morpheus Oracle / \u58a8\u83f2\u65af\u7f51\u7edc - privacy oracle, privacy compute, and datafeed network for Neo N3 and Neo X",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "thisyearnofear/weft": {
+  "pushed": "2026-12-21",
+  "desc": "The verifiable reputation and milestone-funding layer for fluid builder teams ",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "RaceeyXo/blindkeeper": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "95xp4qk8y5-code/veilbounty": {
+  "pushed": "2026-12-21",
+  "desc": "VeilBounty \u2014 Confidential Whitehat Bug Bounty & Enterprise Payroll on BNB Smart Chain powered by Zama FHEVM & ERC-7984",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "steady-auditor-93/veilpay-confidential-payroll-zama": {
+  "pushed": "2026-12-21",
+  "desc": "VeilPay Confidential Payroll on Zama \u2014 FHE-encrypted payroll on BSC testnet",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "hey-research-lab/awesome-robinhood-chain": {
+  "pushed": "2026-12-21",
+  "desc": "Projects building on Robinhood Chain, each with public evidence that it ships. Regenerated weekly from HEY Research Lab's open dataset.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "lawswit/fherminal": {
+  "pushed": "2026-12-21",
+  "desc": "Terminal-first confidential wallet on BNB Chain. Amounts encrypted, addresses honest. Zama FHE on BSC testnet.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "AshThunder/httpz-casino": {
+  "pushed": "2026-12-21",
+  "desc": "HTTPZ Casino \u2014 End-to-End Encrypted 14-Game On-Chain Casino powered by Zama FHEVM & Official Sepolia ERC-7984 cUSDT (Gas-Free Inbuilt Wallet)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Growther99/confidential-bounty-escrow": {
+  "pushed": "2026-12-21",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "RoberVH/zama-cVault-demo": {
+  "pushed": "2026-12-21",
+  "desc": "Basic Zama confidential Vault invest with confidential Tokens app",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "ishol16/sealed-rate": {
+  "pushed": "2026-12-21",
+  "desc": "Sealed Rate frontend",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "xElvolution/cipherdesk": {
+  "pushed": "2026-12-21",
+  "desc": "Confidential institutional OTC and RFP credit desk powered by Zama fhEVM on BNB Chain",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "taufik52/gaji-rahasia": {
+  "pushed": "2026-12-20",
+  "desc": "Confidential payroll on BNB Chain: FHE-encrypted salaries with Zama Protocol (BNB Privacy Hackathon, Zama track)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "iksanpolo/silentterms": {
+  "pushed": "2026-12-20",
+  "desc": "SilentTerms v1.0.0 \u2014 Confidential Early-Payment Invoice Negotiation & cUSDT (ERC-7984) Settlement on BNB Smart Chain Testnet (Zama FHE)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Abbagigo13/Payflow": {
+  "pushed": "2026-12-20",
+  "desc": "Confidential payroll and contractor payments for onchain teams and DAOs.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "oxbfnohom/nullcap": {
+  "pushed": "2026-12-20",
+  "desc": "Confidential AI Agent Spending Vault (Zama FHEVM ERC-7984), Nym 5-Hop Mixnet RPC Shield, Official AnomaPay ARM Studio & 16-Vector EIP-7702 Anti-Drain Firewall o",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "bothuntxyz/quietcart": {
+  "pushed": "2026-12-20",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "emresensoy/egepay-bnb": {
+  "pushed": "2026-12-20",
+  "desc": "Confidential EV charging payments on BNB Smart Chain with Zama FHEVM: encrypted tariffs, metering and settlement (BNB Privacy Hackathon)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Abasiekemeobot/Which-EVM-Chains-Offer-Confidential-Transactions-for-Institutions-": {
+  "pushed": "2026-12-20",
+  "desc": "An independent technical comparison of confidential EVM infrastructure, examining Rayls Enygma, ZKsync Prividium, Oasis Sapphire and Zama FHEVM, supported by a ",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "sbearc/blindbid": {
+  "pushed": "2026-12-20",
+  "desc": "BlindBid \u2014 sealed-bid procurement on encrypted bids (Zama FHE, BSC testnet). BNB Chain Privacy Hackathon, Zama track.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Schw11n/veildesk": {
+  "pushed": "2026-12-20",
+  "desc": "VeilDesk \u2014 confidential agent treasury & sealed-bid trading desk (Zama FHE on BNB Smart Chain testnet)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "hongzhi-zhao/shield-split": {
+  "pushed": "2026-12-20",
+  "desc": "ShieldSplit: private bill splitting with shielded payments (AnomaPay track, BNB Privacy Hackathon)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "buahrasa01-hub/tirai-finance": {
+  "pushed": "2026-12-20",
+  "desc": "Confidential pay-equity audits + credit passports on BNB Chain with Zama FHE",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Cindyoswald17/sealedpayroll": {
+  "pushed": "2026-12-20",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Ghost403-ux/404seal": {
+  "pushed": "2026-12-19",
+  "desc": "Confidential onchain finance on BNB Chain powered by Zama FHE \u2014 sealed amounts, private transfers, public settlement.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Neetuj/DataProtection": {
+  "pushed": "2026-12-19",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "XYZyrAI/veilpay-bnb": {
+  "pushed": "2026-12-19",
+  "desc": "",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "SQKhanh/hq-clearmesh": {
+  "pushed": "2026-12-19",
+  "desc": "ClearMesh \u2014 Confidential Multilateral Netting & Institutional Clearinghouse for ERC-7984 cUSDT on BSC Testnet (Zama FHEVM)",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "GiganticNodes/DeepPull-Magnet-Fishing-Game": {
+  "pushed": "2026-12-19",
+  "desc": "Confidential 3D magnet fishing on Zama FHEVM (Sepolia): the lakebed, your catches, and your coins stay encrypted on chain, with onchain randomness.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "kiencx/veilpay-bnb": {
+  "pushed": "2026-12-19",
+  "desc": "VeilPay \u00b7 Confidential payroll on BNB Smart Chain Testnet with Zama FHE and ERC-7984",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "kalong1998/bidseal-bnb-privacy": {
+  "pushed": "2026-12-19",
+  "desc": "BidSeal \u2014 confidential sealed-bid auctions on BNB Chain with Zama FHE (BNB Privacy Hackathon, Zama track). Losing bids stay encrypted forever.",
+  "queries": [
+   "indexation confidential fhe in:readme"
+  ]
+ },
+ "Edencrypto-IA/cognchain-program": {
+  "pushed": "2026-08-24",
+  "desc": "Verifiable memory layer for AI agents on Solana",
+  "queries": [
+   "rent CPI fhe in:readme",
+   "rent CPI fhe in:readme"
+  ]
+ },
+ "shumhn/Expensee": {
+  "pushed": "2026-06-27",
+  "desc": "Pay your employee in private and in real time fully on chain",
+  "queries": [
+   "rent CPI fhe in:readme",
+   "rent CPI fhe in:readme"
+  ]
+ },
+ "Rohitamalraj/LendGuard": {
+  "pushed": "2026-05-12",
+  "desc": "The Solana lending protocol with cryptographically unforgeable collateral and MEV-resistant liquidations.",
+  "queries": [
+   "rent CPI fhe in:readme",
+   "rent CPI fhe in:readme"
+  ]
+ },
+ "aliveevie/warden": {
+  "pushed": "2026-05-07",
+  "desc": "",
+  "queries": [
+   "rent CPI fhe in:readme",
+   "rent CPI fhe in:readme"
+  ]
+ },
+ "primus-labs/pancakeswapv4-cex-trading-hooks": {
+  "pushed": "2025-03-26",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "focai-acc/focElizaRFC": {
+  "pushed": "2025-02-11",
+  "desc": "focEliza Request for Comments (RFC) is a collection of concepts, protocols, programs, and standards related to Fully On-Chain ElizaOS. RFCs encourage developers",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "primus-labs/zktls-sui-contracts": {
+  "pushed": "2025-01-17",
+  "desc": "",
+  "queries": [
+   "primus zktls in:name,description,readme"
+  ]
+ },
+ "Tariq261/LegalRobot-AI-Hub-Prodigy": {
+  "pushed": "2026-12-24",
+  "desc": "Top Legal Robot AI Mod Tool 2026",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "seoulinside/seoulinside.github.io": {
+  "pushed": "2026-12-22",
+  "desc": "",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "starsh2001/grovespec": {
+  "pushed": "2026-12-19",
+  "desc": "A spec methodology for agentic coding that keeps spec and code from drifting apart \u2014 a tree of contracts, cold multi-reviewer gates before any code, and review ",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "romangalaxys10-spec/zcode-fable": {
+  "pushed": "2026-12-08",
+  "desc": "fable - self-improving experience layer for ZCode: session retrieval, Laya triage, smart routing, video engines (vendored components, see README)",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "anirudhreddymasireddy/OpenBoQ": {
+  "pushed": "2026-11-22",
+  "desc": "",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "Sarbananda2/Flatmate": {
+  "pushed": "2026-11-07",
+  "desc": "Household expense accounting for a shared Indian apartment: residents, rent, electricity, statements and settlements. FastAPI, PostgreSQL and React.",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "KRASA-AI/electrical-ai-skills": {
+  "pushed": "2026-10-13",
+  "desc": "",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "SkillMedev/skills": {
+  "pushed": "2026-10-13",
+  "desc": "The open Skill Me catalog \u2014 every hosted skill as a portable, MIT-licensed SKILL.md",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "rishavdeval716/real-estate-erp": {
+  "pushed": "2026-10-06",
+  "desc": "Enterprise-grade Real Estate ERP / CRM built with CodeIgniter 4, PHP 8.2+, MySQL and responsive web technologies.",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "plot-sale-thaltej/office-space-for-rent-in-ahmedabad-guide-2026-v70": {
+  "pushed": "2026-09-16",
+  "desc": "SEO guide for office space for rent in ahmedabad | https://propertysdeal.in/rent/commercial-property-in-ahmedabad/",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "plot-sale-thaltej/office-space-for-rent-in-ahmedabad-guide-2026-v69": {
+  "pushed": "2026-09-15",
+  "desc": "SEO guide for office space for rent in ahmedabad | https://propertysdeal.in/rent/commercial-property-in-ahmedabad/",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "hirva319/Realtor": {
+  "pushed": "2026-08-17",
+  "desc": "",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "prabhdeep-prog/Mall-Management": {
+  "pushed": "2026-04-23",
+  "desc": "",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "jayemscript/build-150": {
+  "pushed": "2026-04-14",
+  "desc": "Each entry includes a deployment type, difficulty level, a unique or niche feature that differentiates it from existing tools, and a monetization path. Use this",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "harshavardhanjosyula919/spend-analytics-cost-reduction": {
+  "pushed": "2026-02-12",
+  "desc": "Spend Analytics & Cost Reduction | Strategic Sourcing, Financial Modeling, Vendor Analysis | SQL, Power BI, Tableau, Oracle Reporting",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "KellyFederalEnerGy/KMATH": {
+  "pushed": "2026-01-15",
+  "desc": "",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "idowuseyi/vestly": {
+  "pushed": "2026-01-01",
+  "desc": "",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "alowprice23/triangulumv3": {
+  "pushed": "2025-08-26",
+  "desc": "fractal Debugging with advanced agentic cli",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "parmarjh/Real-Estate-Multi-Agent-Chatbot": {
+  "pushed": "2025-07-27",
+  "desc": "\ud83c\udfe0 Multi-Agent  chatbot",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme",
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Rheosta561/BharatRent": {
+  "pushed": "2025-03-16",
+  "desc": "This is the repository for execute 4.0 ",
+  "queries": [
+   "\"escalation clause\" smart contract in:readme"
+  ]
+ },
+ "taza-ae/awesome-dubai-open-data": {
+  "pushed": "2026-12-24",
+  "desc": "Official and open data sources, maps, APIs and open-source tools about Dubai and the United Arab Emirates, each one opened and checked by hand.",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "sarusarvesh993-cyber/dubai-property-decision-engine": {
+  "pushed": "2026-12-24",
+  "desc": "Daily-refreshed fair-price, rent-check and market-pulse analytics on Dubai Land Department open data (Python + DuckDB + Next.js + GitHub Actions)",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "xpertai-enterprise/industry-solutions": {
+  "pushed": "2026-12-24",
+  "desc": "industry-solutions",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "pisland-apps/my-ledger": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "yojahny55/duncan-ideas": {
+  "pushed": "2026-12-23",
+  "desc": "\ud83d\udd2c AI-powered startup ideas: daily research + prototypes you can steal",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "businessutil/file-tools": {
+  "pushed": "2026-12-20",
+  "desc": "Small browser tools for specific files and tasks",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "angelamithi/rafiq": {
+  "pushed": "2026-12-19",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "lloyal-ai/fieldnote": {
+  "pushed": "2026-12-24",
+  "desc": "On-Device Deep Research in Typescript",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "vezril/claude-toolkit": {
+  "pushed": "2026-12-17",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "aravindnk22/doitoffline-samples": {
+  "pushed": "2026-12-14",
+  "desc": "Sample files for every tool on doitoffline.app, with the result each should give",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "pisland-apps/test_ledger": {
+  "pushed": "2026-12-07",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "pfniyigena/NIWE-POS": {
+  "pushed": "2026-12-07",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Toon-Zypherion/isklls-skills": {
+  "pushed": "2026-12-01",
+  "desc": "Free PRISM skills for AI agents: Claude Code, Codex, Cursor and more.",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "LateMigo/Collabothon-2026": {
+  "pushed": "2026-11-22",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Tasnim-Uddin/EasyRead-AI": {
+  "pushed": "2026-11-15",
+  "desc": "Imperial AI Hackathon (Voice, Vision & Generative Media)",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "b0b90/cubbbix-tools": {
+  "pushed": "2026-11-04",
+  "desc": "A curated list of free online tools from Cubbbix",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Shahabaaa/dubai-real-estate-ai": {
+  "pushed": "2026-10-28",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Apihpih96/Sewacheck": {
+  "pushed": "2026-10-27",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "ajay11110/ideas": {
+  "pushed": "2026-10-15",
+  "desc": "A collection of 20 modern SaaS ideas different from standard college project ideas.",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Raoulito/SolnadoCash": {
+  "pushed": "2026-10-01",
+  "desc": "A privacy protocol for Solana based on zk",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Mohitha-Gm/FinAgent": {
+  "pushed": "2026-09-27",
+  "desc": "FinAgent: AI financial decision engine built for the HackerRank Orchestrate \"Buy or Wait?\" challenge to predict affordability and optimize payment schedules.",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Andrew-jose/clauselens": {
+  "pushed": "2026-09-26",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "thomas-ai-hirethomas/frutti-ai-video-prompts": {
+  "pushed": "2026-09-26",
+  "desc": "The AI Video Prompt Book 2026: 698 free, original prompts for talking fruit, Italian brainrot, talking bugs, teeth, pet drama and every other vertical AI video ",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "bhatt89-kb/project1000": {
+  "pushed": "2026-09-26",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "staocubee/potg": {
+  "pushed": "2026-09-21",
+  "desc": "property on the go solution",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "markusbug/rent-relief-bot": {
+  "pushed": "2026-09-20",
+  "desc": "Tenant tools paid per call in USDC on Base via x402. Every dollar buys back $RRB.",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "saurabhmj11/war-2": {
+  "pushed": "2026-09-17",
+  "desc": "warrrrr",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Prathamesh404NotFound/nova-voice-assistant": {
+  "pushed": "2026-08-18",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "som3a-web/dubai-tenancy-auditor": {
+  "pushed": "2026-08-01",
+  "desc": "Agent that reads a Dubai tenancy contract and tells you whether your landlord's rent increase is legal under Decree 43/2013",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "AbdelrehmanElhaj/propza-amlak": {
+  "pushed": "2026-07-17",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Harpreet2021/LegalLens_V2": {
+  "pushed": "2026-07-12",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Zabhahs/Hearth2Home": {
+  "pushed": "2026-06-20",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "skillim-hub/awesome-israel-ai-skills": {
+  "pushed": "2026-06-14",
+  "desc": "Awesome list: AI agent skills & MCP servers for Israel",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "regcam/atltraffic": {
+  "pushed": "2026-05-22",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "seanwevans/ombud": {
+  "pushed": "2026-04-18",
+  "desc": "A digital bureaucratic advocate that helps people navigate complex institutions like the DMV, hospitals, and courthouses with clarity, guidance, and empathy.",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "jansoganci/emlak-crm": {
+  "pushed": "2026-04-10",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "terragreg68/roof-dao": {
+  "pushed": "2026-03-16",
+  "desc": "#\ud83c\udfe0 Overview",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "satvikboi/Hack-JKLU-2026-Pre-": {
+  "pushed": "2026-02-20",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "manasjawed1/homebase": {
+  "pushed": "2026-02-07",
+  "desc": "homebase - agentic systems for real estate mgmt",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Varshithvhegde/contract-compass": {
+  "pushed": "2026-02-07",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "slim-33/RentRescue": {
+  "pushed": "2026-01-18",
+  "desc": "nwHacks 2026",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "samjasper579/roof-dao": {
+  "pushed": "2026-01-10",
+  "desc": "roof-dao - Clarity Smart Contracts",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "shashankraj-9/Rental-Agreement-System": {
+  "pushed": "2025-12-06",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "sudenurozturkk/SMARTRENTVAULT": {
+  "pushed": "2025-11-30",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "balogunmariam3339/Commercial-lease-management": {
+  "pushed": "2025-11-04",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "Ash6604/legal-analyzer-project": {
+  "pushed": "2025-10-25",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "busolamartins211/decentralized-housing-cooperative": {
+  "pushed": "2025-10-15",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "tiepviet/my-prompt": {
+  "pushed": "2025-10-08",
+  "desc": "Prompt Engineering: A Comprehensive Guide",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "aarsh1a/legal-analyzer-app": {
+  "pushed": "2025-09-24",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "CyrusPryme/PropXtra": {
+  "pushed": "2025-09-19",
+  "desc": "Property management software",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "AdaNaomiX/Smart-Lease-Agreement-Manager": {
+  "pushed": "2025-08-16",
+  "desc": "A contract that automates residential or commercial lease agreements. It handles security deposits, monthly rent payments (in STX or an SIP-010 token), and enfo",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "adamufatiha81/Blockchain-Based-Public-Housing-Quality-and-Tenant-Rights-Protection-System": {
+  "pushed": "2025-08-03",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "hmsvigle/chatbot-qa": {
+  "pushed": "2025-08-01",
+  "desc": "QA Chatbot",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "wlagho/BudgetHero": {
+  "pushed": "2025-07-04",
+  "desc": "Gamified Financial Literacy Web App (React-based)",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "mgattello/built-ai": {
+  "pushed": "2025-06-22",
+  "desc": "Built AI challenge",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "zakariyyam662/Blockchain-Based-Commercial-Lease-Administration": {
+  "pushed": "2025-04-20",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "codyy6/Ocean-Dubai-House-Rental-and-Sales-Prediction": {
+  "pushed": "2025-02-12",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "seanmanik/RentGuardHackRU": {
+  "pushed": "2024-03-24",
+  "desc": "",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "josephpasik/theblock-web3": {
+  "pushed": "2020-06-17",
+  "desc": "Solidity contracts that provide backend functionality for a web platform where tenants and landlords interact on a peer-to-peer network",
+  "queries": [
+   "\"rent increase\" smart contract in:readme"
+  ]
+ },
+ "punkpeye/awesome-remote-mcp-servers": {
+  "pushed": "2026-12-24",
+  "desc": "A collection of remote MCP servers.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Manavarya09/public-apis-live": {
+  "pushed": "2026-12-24",
+  "desc": "Every public API in one place \u2014 aggregated, deduped, and auto-checked for reachability. Refreshed daily. npm + Claude plugin + live search.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "safdafang/rattle-index": {
+  "pushed": "2026-12-24",
+  "desc": "An index of crates, AnTT proof libraries, formal models and tools for the Rattle programming language: searchable, verification-audited, links only.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "WuEcho/WuEcho": {
+  "pushed": "2026-12-24",
+  "desc": "My GitHub Profile",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "forcescreenconceal83/sagdqx": {
+  "pushed": "2026-12-24",
+  "desc": "Place your own limit orders on World prediction market tokens on Solana \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "quicknode/solana-program-examples": {
+  "pushed": "2026-12-23",
+  "desc": "The largest actively maintained set of Solana programs ('smart contracts') on the internet.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Forcechelocate/pjgndb": {
+  "pushed": "2026-12-23",
+  "desc": "An MCP server that gives AI agents full onchain access to Cookie Chain \u2014 trade, launch, LP, stake, and bridge to Solana. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "solana-foundation/program-examples": {
+  "pushed": "2026-12-24",
+  "desc": "A repository of Solana program examples",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "IndieMinimalist/awesome-stars": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Abdulla-Nurislam/Roofic": {
+  "pushed": "2026-12-23",
+  "desc": "\u041f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0430 \u0434\u043b\u044f \u0442\u043e\u043a\u0435\u043d\u0438\u0437\u0430\u0446\u0438\u0438 \u043d\u0435\u0434\u0432\u0438\u0436\u0438\u043c\u043e\u0441\u0442\u0438 \u0441 \u0434\u043e\u043b\u0435\u0432\u043e\u0439 \u0430\u0440\u0435\u043d\u0434\u043e\u0439 (RWA) \u043d\u0430 \u0431\u043b\u043e\u043a\u0447\u0435\u0439\u043d\u0435 Solana, \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044e\u0449\u0430\u044f \u043d\u0435\u043f\u0435\u0440\u0435\u0434\u0430\u0432\u0430\u0435\u043c\u044b\u0435 \u0442\u043e\u043a\u0435\u043d\u044b Token-2022, \u0440\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u0435\u043d\u0438\u0435 \u0430\u0440\u0435\u043d\u0434\u043d\u043e\u0439 \u043f\u043b\u0430\u0442\u044b ",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "aamirmanisa/onenomad": {
+  "pushed": "2026-12-22",
+  "desc": "One Nomad is a curated directory of the internet's best websites, tools, apps, and brands\u2014organized into 92 categories spanning AI, software, finance, travel, t",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "chiholung-cmd/free-api-collection": {
+  "pushed": "2026-12-22",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Correia-jpv/fucking-public-apis": {
+  "pushed": "2026-12-22",
+  "desc": "A collective list of free APIs. With repository stars\u2b50 and forks\ud83c\udf74",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Chilee899Chilee8994361/public-apis": {
+  "pushed": "2026-12-21",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "eltociear/awesome-molt-ecosystem": {
+  "pushed": "2026-12-21",
+  "desc": "The brutally honest map of where AI-agent money actually flows. Every number measured, dated, and re-checked \u2014 including the ones that turned out to be wrong. L",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "public-apis/public-apis": {
+  "pushed": "2026-12-21",
+  "desc": "A collective list of free APIs",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "87maxi/ecommerce-solana": {
+  "pushed": "2026-12-21",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "liuzhenqi77/awesome-stars": {
+  "pushed": "2026-12-20",
+  "desc": "A curated list of my GitHub stars by stargazed",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "stisa/allstars": {
+  "pushed": "2026-12-20",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "across-protocol/contracts": {
+  "pushed": "2026-12-22",
+  "desc": "Smart contracts for Across protocol",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "shadowcorp-1/taxonomy": {
+  "pushed": "2026-12-19",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "MobinX/awesome-mcp-list": {
+  "pushed": "2026-12-19",
+  "desc": "A concise list for mcp servers",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "saeidshirazi/Awesome-Smart-Contract-Security": {
+  "pushed": "2026-12-19",
+  "desc": "A curated list of Smart Contract Security materials and resources For Researchers",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "eco/eco-routes-svm": {
+  "pushed": "2026-12-18",
+  "desc": "Eco Routes Protocol SVM Implemetation",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "maheashtiwarrii-dev/maheashtiwarrii-dev": {
+  "pushed": "2026-12-18",
+  "desc": "Mahesh Tiwari - Enterprise AI Strategy & Transformation Leader | Oracle HCM Cloud | Agentic HCM | Oracle APEX AI | PMP | Bengaluru",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Solizardking/skillhub-main": {
+  "pushed": "2026-12-17",
+  "desc": "674 installable agent skills \u2014 including a 69-skill Google integration and a 229-skill NVIDIA stack (CUDA, Jetson, NeMo, DeepStream, cuOpt, TAO, Holoscan, Earth",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "TrustLine-id/stellar-validation-engine": {
+  "pushed": "2026-12-17",
+  "desc": "Validation Engine implementation for Stellar integrating Trustline's Oracle with multiple on-chain data sources",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Candra0x6/tapmaybe": {
+  "pushed": "2026-12-17",
+  "desc": "Shielded instant POS & Payment Links on Solana Intel TDX PER: every checkout rolls Free VRF for 100% Free Rebates or NVDAx/NETx shares.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Aurikology/solgraph": {
+  "pushed": "2026-12-16",
+  "desc": "Read-only Solana assistant: a LangChain agent over an Apache AGE graph of wallets, tokens and transfers. Python, FastAPI, devnet by default, no keys.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "ukcreations/Pulse": {
+  "pushed": "2026-12-16",
+  "desc": "Trade Solana from your phone with atomic pair trading, structured trade plans, risk first perpetuals, and automated exits, built natively for Android & Solana S",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Div1912/Pulse": {
+  "pushed": "2026-12-15",
+  "desc": "Trade Solana from your phone with atomic pair trading, structured trade plans, risk first perpetuals, and automated exits, built natively for Android & Solana S",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "uhub/awesome-agent": {
+  "pushed": "2026-12-15",
+  "desc": "A curated list of awesome AI Agent frameworks, libraries and software.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "chainstacklabs/world-xyz-limit-orders": {
+  "pushed": "2026-12-14",
+  "desc": "Place your own limit orders on World prediction market tokens on Solana",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Squads-Protocol/smart-account-program": {
+  "pushed": "2026-12-23",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "QAQMMMMMAAAAA/Public-apis": {
+  "pushed": "2026-12-14",
+  "desc": "Mirror of public-apis/public-apis (2000+ free APIs + MCP servers), synced 2026-11-02",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "kliment-dukovski/rebalancer": {
+  "pushed": "2026-12-13",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "PRU-Blockchain/rung": {
+  "pushed": "2026-12-12",
+  "desc": "Rung Auto: three slippage levels measured from each pump.fun token's own trades (CoinGecko onchain API), bought with one signature on Solana. Built from 1 Dec 2",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "drained69/brier": {
+  "pushed": "2026-12-19",
+  "desc": "Brier: type a market belief, competing AI desks trade it as on-chain perp books, and self-settling pm-AMM prediction markets score every call. Solana Perps & Pr",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "themusebook/skills": {
+  "pushed": "2026-12-12",
+  "desc": "Canonical Skill Hub \u2014 594 installable agent skills (Solizardking/skillhub). Install: npx github:Solizardking/skillhub install",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "ChristianCL92/rental_escrow": {
+  "pushed": "2026-12-11",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "fariztiger/deployer": {
+  "pushed": "2026-12-08",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "LandryOkoye/tenor": {
+  "pushed": "2026-12-08",
+  "desc": "Tenor: prediction markets you can bundle, share and cash out early, on Solana",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "miracleunvrs/evently": {
+  "pushed": "2026-12-07",
+  "desc": "Event platform with verifiable non-transferable Token-2022 tickets on Solana Devnet",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "niranjanc14-creator/Freemium-APIs": {
+  "pushed": "2026-12-05",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "dodo1653/qlaxon": {
+  "pushed": "2026-12-03",
+  "desc": "Quantum-locked staking on Solana. $QLAXON QLXd5Nw3BmnA4uYKCaDJf32VgyzHuRrc211Xs8ynuD5",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "enhansome/enhansome-molt-ecosystem": {
+  "pushed": "2026-12-03",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "nemorixgroup/Solana-Knowledge-Base": {
+  "pushed": "2026-12-02",
+  "desc": "A comprehensive, in-depth technical guide to the Solana blockchain - covering its account model, transaction structure, RPC interface, token programs, and payme",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "enhansome/enhansome-x402": {
+  "pushed": "2026-12-02",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "enhansome/enhansome-Awesome-Smart-Contract-Security": {
+  "pushed": "2026-12-02",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "joseph1268/multitarefas": {
+  "pushed": "2026-12-01",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "parthbadgire-code/kredence": {
+  "pushed": "2026-12-01",
+  "desc": "decentralized, on-chain protocol built on Solana that protects digital creators by establishing immutable proof of originality, providing trustless licensing me",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Turauly/8-15": {
+  "pushed": "2026-11-30",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "antonkarasbiz/solana-program-examples": {
+  "pushed": "2026-11-30",
+  "desc": "Solana program examples in Anchor, Pinocchio, and native Rust for on-chain engineers.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Sammy949/reliefvault": {
+  "pushed": "2026-11-29",
+  "desc": "Voucher aid that settles on Solana: claims, vendor payments and reconciliation in one program",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Psybre/tab-solana": {
+  "pushed": "2026-11-29",
+  "desc": "Custody-free prepaid payments for events on Solana. Pay with a QR even with no signal, stalls get paid directly, and leftover balance returns automatically. Bui",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "YASH514131/slotline": {
+  "pushed": "2026-11-28",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "0xBaqi/plumbline": {
+  "pushed": "2026-11-28",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "danielszki/apis-publicas": {
+  "pushed": "2026-11-27",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "usainbluntmx/the-pit": {
+  "pushed": "2026-11-27",
+  "desc": "Arena de trading privada sobre Solana + MagicBlock: libro sellado en un TEE, mordidas por VRF y cero fees en un Ephemeral Rollup.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "tributary-so/tributary": {
+  "pushed": "2026-11-23",
+  "desc": "Bringing Web2's subscription simplicity to Web3. Tributary enables any Solana-based business to offer truly automated recurring payments",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "cookiechain/cookie-mcp": {
+  "pushed": "2026-11-21",
+  "desc": "An MCP server that gives AI agents full onchain access to Cookie Chain \u2014 trade, launch, LP, stake, and bridge to Solana.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "DeeveshBeegun/solemn": {
+  "pushed": "2026-11-21",
+  "desc": "Solana meme coin trading bot",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "ZhenningLang/GitHub-Michelin": {
+  "pushed": "2026-11-18",
+  "desc": "Agent-first, natural-language index for open-source selection \u2014 when to use, when NOT to use, comparisons, tech stack, deps, ops cost. Built for coding agents.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "andresGitDev/public-apis": {
+  "pushed": "2026-11-13",
+  "desc": "Public Apis",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Sticksimsai/FAFA": {
+  "pushed": "2026-11-12",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "MdSadiqMd/TraceZero": {
+  "pushed": "2026-11-11",
+  "desc": "A privacy proxy for your crypto transactions (ZK Proofs)",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "aarearavind7/trade": {
+  "pushed": "2026-11-11",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "rasheey97-alt/100-days-of-solanas": {
+  "pushed": "2026-11-11",
+  "desc": "solana Hackathon",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-build-an-autonomous-capital-agent-o-b43d19": {
+  "pushed": "2026-11-10",
+  "desc": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "0xedgelessblade/edgelessblade": {
+  "pushed": "2026-11-10",
+  "desc": "edgelessblade (\u91cd\u528d\u7121\u92d2): my writings on Tesla, US stocks, rates, AI agents and life, in English. See llms.txt and llms-full.txt.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "brunonzwili-lgtm/solrallyv4": {
+  "pushed": "2026-11-10",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "helshafaie45/public-apis": {
+  "pushed": "2026-11-10",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "bytx88/meme-fast": {
+  "pushed": "2026-11-10",
+  "desc": "Narrative-to-market intelligence for emerging crypto themes",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "iamvazghen/Ruben": {
+  "pushed": "2026-11-07",
+  "desc": "Self-hosted financial research agent: deterministic 0-100 investment grades on two horizons (1-3y and 20y+), 84 tools across ~66 exchanges, Telegram + terminal.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "ghebrehiwotnatnael-cmd/Schule": {
+  "pushed": "2026-11-16",
+  "desc": "https://github.com/public-apis/public-apis.git",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-rumbo-a-breakpoint-2026--gana-una-e-b2b42e": {
+  "pushed": "2026-11-05",
+  "desc": "Rumbo a Breakpoint 2026: gana una entrada y apoyo para tu viaje - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-solana-action---dialect-blink-for-1-41116e": {
+  "pushed": "2026-11-05",
+  "desc": "Solana Action & Dialect Blink for 1-Click Vault Deposit - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-explain-tokenization-supercycle-for-28f767": {
+  "pushed": "2026-11-05",
+  "desc": "Explain Tokenization Supercycle for an Asset Category - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-share-your-most-memorable-solana-br-ba5b25": {
+  "pushed": "2026-11-05",
+  "desc": "Share Your Most Memorable Solana Breakpoint Moment on X - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-launch---trade-on-daejin--write-a-t-7d326f": {
+  "pushed": "2026-11-05",
+  "desc": "Launch & Trade on Daejin: Write a Twitter Thread and Create a Market - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-grow-rewards--make-your-first-move-33e2ef": {
+  "pushed": "2026-11-05",
+  "desc": "Grow Rewards: Make Your First Move - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-blockchain-hack-krak-w---submission-e54fa1": {
+  "pushed": "2026-11-05",
+  "desc": "Blockchain Hack Krak\u00f3w - Submissions - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-solana-summit-canada-creator-challe-c8099d": {
+  "pushed": "2026-11-05",
+  "desc": "Solana Summit Canada Creator Challenge - part 2 - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-develop-solana-web3-project-mvp---p-d51564": {
+  "pushed": "2026-11-05",
+  "desc": "Develop Solana web3 Project MVP & Pitch for KUBG UNI Vibeathon - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-travel-boost--create-content-for-br-03225e": {
+  "pushed": "2026-11-05",
+  "desc": "Travel boost: Create Content for Breakpoint 2026 - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "mujtbabbas/public-apis": {
+  "pushed": "2026-12-23",
+  "desc": "A collective list of free APIs. Enhanced standalone edition based on public-apis/public-apis @ 93086df. v1.0.0 baseline, v1.1.0 enhancements (About/changelog, C",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "majednitol/nft-marketplace": {
+  "pushed": "2026-11-03",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "majednitol123/Multi-Chain-NFT-Platform": {
+  "pushed": "2026-11-03",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Stan-lee13/graphite": {
+  "pushed": "2026-12-17",
+  "desc": "Semantic transaction verification for AI agents on Solana.",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-trade-on-kriptok-league-and-share-y-20bf40": {
+  "pushed": "2026-11-02",
+  "desc": "Trade on KriptoK League and Share Your Round Experience | $2,000 USDC - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-create-content-on-premier-league-pr-e52396": {
+  "pushed": "2026-11-02",
+  "desc": "Create Content on Premier League Predictions with worm \ud83e\udeb1\u26bd - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-hackathon-universit-ria-superteam-b-23e772": {
+  "pushed": "2026-11-02",
+  "desc": "Hackathon Universit\u00e1ria Superteam Brasil - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "wiliancolomboo-tech/web3-solana-summit-video-challenge-3b7643": {
+  "pushed": "2026-11-02",
+  "desc": "Solana Summit Video Challenge - Automated High-Performance Deliverable",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "alebeta06/solana-token-swap": {
+  "pushed": "2026-11-02",
+  "desc": "Fixed-price SPL token swap in Rust + Anchor 1.2 \u00b7 PDA vaults, canonical mint order \u00b7 Deployed on devnet \u00b7 CodeCrypto M15",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Antrikshcodes/public-apis": {
+  "pushed": "2026-11-01",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "EmmanuelMunanka38/Blockchain101": {
+  "pushed": "2026-10-30",
+  "desc": "The frist Blockchain project ",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "Debagithub567/property-vault": {
+  "pushed": "2026-10-29",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "brunonzwili-lgtm/sol-rally-v3": {
+  "pushed": "2026-12-14",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "zhanglizi971-crypto/public-apis": {
+  "pushed": "2026-10-27",
+  "desc": "",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "shreyanshagarwalofficial/Trading-Investing-and-Financial-Markets-Zero-to-Advanced": {
+  "pushed": "2026-10-25",
+  "desc": "Trading, Investing and Financial Markets \u2014 Zero to Advanced: India + global markets | Free-first learning | Research, risk management and practical projects  Th",
+  "queries": [
+   "CPI rent blockchain in:readme"
+  ]
+ },
+ "RzWilliam/mantrack-chapters": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "MeHzqq/mz": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "phaema/phaema-app": {
+  "pushed": "2026-12-24",
+  "desc": "Property Holdings and Estate Management Application",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "srinikhil-07/financial-analysis": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Vidigal-code/git-page-docs": {
+  "pushed": "2026-12-24",
+  "desc": "Powered by Next.js 15, React 19, TypeScript, and Node.js, this project builds multilingual documentation for GitHub Pages. It uses static export, ESLint, react-",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "m15079hn/drdaip-ai-leadership": {
+  "pushed": "2026-12-24",
+  "desc": "How-to reference for teams running several AI agents. Open one unit per problem (\"done\" that is not done, silent stalls, repeated corrections, decisions never a",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "BlockVisors/ff-core": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "BenPfeffer-bot/inflation-index-conventions-engine": {
+  "pushed": "2026-12-24",
+  "desc": "Inflation index & conventions engine: reference CPI, index ratios, lags, calendars (C++20 core, Python bindings)",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "bdyiga/finmcp-eval": {
+  "pushed": "2026-12-24",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "sajeetharan/SajeeWeb": {
+  "pushed": "2026-12-23",
+  "desc": "Personal Website - Built to share insights, help developers, and inspire growth. \ud83c\udf0d\u2728 ",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "RandyNorthrup/muse-spark-code": {
+  "pushed": "2026-12-23",
+  "desc": "Unofficial: Meta's Muse Spark as one coding agent in every editor: Zed, JetBrains IDEs, Neovim and Emacs over ACP, plus Cursor, Windsurf, VSCodium and VS Code. ",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "rym-zoghlami/smart-metering-plc-tests": {
+  "pushed": "2026-12-22",
+  "desc": "Smart Metering & PLC network test bench: noise injection, topology changes and data integrity on my own simulator (Robot Framework + Pytest)",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Sappience/asset-insider-docs": {
+  "pushed": "2026-12-22",
+  "desc": "Asset Insider help topics and user guides (public). Published at docs.assetinsider.ai.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "danotchuuy/home-lab-manager": {
+  "pushed": "2026-12-21",
+  "desc": "A go server for managing and hosting docker based game servers",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "SupersuitUp/artifacts": {
+  "pushed": "2026-12-20",
+  "desc": "Publish markdown as branded, read-aloud pages from a Next.js app. npm: @supersuit/artifacts",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "voytas75/skills": {
+  "pushed": "2026-12-20",
+  "desc": "Reusable AI agent skills for structured analysis, focused planning, evidence-based review, image prompting, and IT procedure design.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ICJIA/pdf-search-index": {
+  "pushed": "2026-12-15",
+  "desc": "Apache Solr for client-side apps \u2014 without Solr. Build-time PDF text extraction that turns every PDF on your site into a searchable row and ships the index as a",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "FRANKD-UX/portfolio": {
+  "pushed": "2026-12-14",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "teerapongw-oss/qa-workspace": {
+  "pushed": "2026-12-14",
+  "desc": "Browser tool that turns Jira stories into a test-case Excel workbook (Summary + one sheet per story). EN/TH UI. Open index.html to run.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "babak-rasti-meymandi/Human-AI-Authorization-Evaluation": {
+  "pushed": "2026-12-13",
+  "desc": "Independent research on human authorization, semantic deviation, and evidence in AI-assisted engineering.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "piyook/Litany-Reader": {
+  "pushed": "2026-12-13",
+  "desc": "self help tool with breathing guide.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "talgreen1/music-room": {
+  "pushed": "2026-12-11",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "mikulgohil/claude-project-brain": {
+  "pushed": "2026-12-11",
+  "desc": "Shared GitHub-backed project brain for Claude Chat, Cowork and Claude Code: org plugin + project template",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "adriana-cybergrc/cyber-grc-engineering-portfolio": {
+  "pushed": "2026-12-10",
+  "desc": "Cyber GRC, SAP Security, SAP GRC, GRC Engineering, and AI Governance projects focused on cybersecurity risk management, security controls, segregation of duties",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "oscarosk/fineprint": {
+  "pushed": "2026-12-08",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "fettstorch/mustard": {
+  "pushed": "2026-12-07",
+  "desc": "chrome/firefox plugin to create and read private or published notes/annotations on webpages. Users can follow other users' notes. Its called mustard because of ",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "xjamesmorris/rhyolite": {
+  "pushed": "2026-12-24",
+  "desc": "Extensible, agentic, OSS analysis platform supporting multiple LLM harnesses. Initial feature is repo-review : evidence-based, read-only reviews of public git r",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "case-forge/bundletool": {
+  "pushed": "2026-12-03",
+  "desc": "BundleTool: court-ready PDF bundles built on your own device, with a command line build. A fork of BunTool by Tris Sherliker (MPL-2.0).",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "suhasagg/ragtrust-zero-trust-provenance-runtime": {
+  "pushed": "2026-12-03",
+  "desc": "Production-grade Zero Trust RAG Security & Provenance Runtime for secure Generative AI and AI Agents \u2014 defends against RAG poisoning, prompt injection and untru",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "PriyankVyas31/engineer-quest": {
+  "pushed": "2026-11-30",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "hiennguyen9874/llm-wiki": {
+  "pushed": "2026-12-23",
+  "desc": "A personal second-brain repository designed to be maintained by an LLM agent and browsed by a human in Obsidian",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ritika-megha/ritika-megha.github.io": {
+  "pushed": "2026-11-17",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "remanthg/sec-13-f-holdings-tracker": {
+  "pushed": "2026-11-17",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "AduAkorful/ghostline": {
+  "pushed": "2026-11-13",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "JeremyHennessy/AI-Research": {
+  "pushed": "2026-12-11",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "shashank-thenkan/test": {
+  "pushed": "2026-11-12",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ismailizmajlov-oss/VAG-TECH-PRO": {
+  "pushed": "2026-11-11",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "michaelaylett1/michaelaylett-website": {
+  "pushed": "2026-11-09",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "josephovictor/Portfolio_Website_VA": {
+  "pushed": "2026-11-06",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Collinxese/shortlet-ai-receptionist": {
+  "pushed": "2026-11-04",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Lowkh/Front_End_Development_Research_Topics": {
+  "pushed": "2026-11-04",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Venuss1337/erlc-organization": {
+  "pushed": "2026-11-02",
+  "desc": "A comprehensive organizational framework for a Roblox ER:LC community, covering governance, staff hierarchy, departmental management, independent oversight, and",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Nagaprasad13/curr_min_project": {
+  "pushed": "2026-11-01",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "SamuelDharshi/bonded": {
+  "pushed": "2026-10-30",
+  "desc": "Guadrail for agents using proof-checking mechanism",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "awskhalid33/FolioLab-Showcase": {
+  "pushed": "2026-10-29",
+  "desc": "Interactive portfolio optimisation, backtesting and quantitative risk modelling with Python, Streamlit and reproducible analytics.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "SiyaPahuja-ai/Crime-Network-Intelligence-System": {
+  "pushed": "2026-10-14",
+  "desc": "Crime Network Intelligence System is a data-driven crime analysis platform designed to manage criminal records, visualize criminal networks, identify connection",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "mertcanakdogan/energy-market-intelligence-dashboard": {
+  "pushed": "2026-10-11",
+  "desc": "Pricing case study on synthetic data (fictional Tavra Energy, TRY): how much of the list price the company keeps, why revenue changed, price elasticity checked ",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "yuanhao-cui/Awesome-Integrated-Sensing-and-Communications": {
+  "pushed": "2026-10-10",
+  "desc": "A curated list of Integrated Sensing and Communications resources",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "rickykarunia/ai-research-orchestration": {
+  "pushed": "2026-10-05",
+  "desc": "Vault-based AI research orchestration for Claude Code and Codex: raw \u2192 wiki \u2192 output loop, routing index, local and cloud retrieval.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ARUNAGIRINATHAN-K/awesome-llmsecops": {
+  "pushed": "2026-10-05",
+  "desc": "\u2728LLM Security Operations for securing AI systems throughout their lifecycle.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "kritika1808/b083-week4-mediroza": {
+  "pushed": "2026-10-02",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ecombio/storefront": {
+  "pushed": "2026-10-01",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Varunshinde01/Midnight-5": {
+  "pushed": "2026-09-30",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "EthanZane25/betty-clowers-estate-investigation": {
+  "pushed": "2026-08-30",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ahmedsaeed56/LegalSpy": {
+  "pushed": "2026-08-29",
+  "desc": "Local-first RAG system for Pakistani lawyers. Two-tier privacy (Ollama or Gemini), LangGraph routing across firm docs + web, Track A verbatim source display, lo",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "asimx07/warden": {
+  "pushed": "2026-08-27",
+  "desc": "Gated evaluate/improve/guarantee quality layer prototype for AI-generated content",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "varun-jose/agentcompat.ci": {
+  "pushed": "2026-08-25",
+  "desc": "Cross-agent behavioural compatibility testing for AI coding agents.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "seyhunak/awesome-banking": {
+  "pushed": "2026-08-20",
+  "desc": "A curated, production-first guide to the banking domain \u2014 products, payments, security, compliance, architecture, AI, low-code/no-code, and mobile design. Conve",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "tantm/tantm.github.io": {
+  "pushed": "2026-10-16",
+  "desc": "CV c\u00e1 nh\u00e2n",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ppgranger/local-legal": {
+  "pushed": "2026-08-03",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Suchismita40/anonymous-mental-health-survey": {
+  "pushed": "2026-07-27",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "alexanderswt/seo-case-studies": {
+  "pushed": "2026-07-21",
+  "desc": "SEO Portfolio: Organic Growth, Recovery, Linkbuilding & Automation",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Aleksandersenmartin/claudecode_to_obsidian": {
+  "pushed": "2026-07-20",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "dantolu8601/cca-f-mock-exam-07f5170a1d57": {
+  "pushed": "2026-06-23",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "MohammedHamadi/sigma-vote": {
+  "pushed": "2026-05-13",
+  "desc": "An end-to-end verifiable, anonymous, and homomorphically tallied electronic voting system.",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "BOYRAHEEM/IDIntel-Ghana": {
+  "pushed": "2026-05-08",
+  "desc": "ID intelligence and identity verification platform for Ghana",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "lekithkishore/MINDLY": {
+  "pushed": "2026-03-01",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "sjpierce/SANETPA": {
+  "pushed": "2026-02-14",
+  "desc": "Research Compendium for a Study of Sexual Assault Nurse Examiner Training Program Attrition",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Thulasi3012/ContractX_": {
+  "pushed": "2025-12-17",
+  "desc": "A sophisticated document analysis system that combines AI-powered text extraction, table detection, visual recognition, knowledge graph construction, and an int",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "lavanyamahalle/SPPU-BE-LP4": {
+  "pushed": "2025-11-06",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "blueming-hue/sih-mindly": {
+  "pushed": "2025-09-24",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "blueming-hue/sih": {
+  "pushed": "2025-09-23",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "raizoken23/Stage_One": {
+  "pushed": "2025-09-20",
+  "desc": "The Brotherhood Public tools",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "ivankatliarchuk/renovate-gitlab-bot-fork": {
+  "pushed": "2024-12-25",
+  "desc": "Fork from gitlab gitlab.com/gitlab-org/frontend/renovate-gitlab-bo",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "jdhova/Java-Basics": {
+  "pushed": "2024-08-19",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "haslhofer/readinglist": {
+  "pushed": "2024-07-14",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "cenz19/HadiTech-Online_Computer_Shop_Website": {
+  "pushed": "2024-07-11",
+  "desc": "This professionally designed front-end project for the Hadi Tech website excels in performance, passing Lighthouse testing and optimizing all images. It fully s",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Manssizz/CendrawasihLeech": {
+  "pushed": "2023-04-29",
+  "desc": "A bot for mirroring content to Telegram",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "N-SUDY/Leech-Only": {
+  "pushed": "2022-12-19",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Baport/bilatsakagang": {
+  "pushed": "2022-05-09",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Baport/cedra": {
+  "pushed": "2022-03-30",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "bataroamartin/karagkeech": {
+  "pushed": "2021-11-04",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "bataroamartin/12": {
+  "pushed": "2021-10-30",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "hatoyski/taragkeech": {
+  "pushed": "2021-10-30",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "emmaneugene/CS102-social-magnet": {
+  "pushed": "2021-01-28",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "Thompson-NO3/OALD": {
+  "pushed": "2018-05-17",
+  "desc": "",
+  "queries": [
+   "\"index-linked\" confidential in:readme"
+  ]
+ },
+ "george-prime/briefs": {
+  "pushed": "2026-12-24",
+  "desc": "Georgeprime day, week, and month briefs",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "ulkeeren/PradoLab": {
+  "pushed": "2026-12-23",
+  "desc": "A personal quant research lab built on L\u00f3pez de Prado's Advances in Financial Machine Learning: Go market-data recorder for Binance futures, years of tick histo",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "prernaarora-design1515/anchorline-capital": {
+  "pushed": "2026-12-20",
+  "desc": "News-driven paper-trading pilot (Alpaca paper account)",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "Mananssehh/w5-trading": {
+  "pushed": "2026-12-16",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "uFawkes/prei": {
+  "pushed": "2026-12-23",
+  "desc": "Passive real estate investment analytics \u2014 screen, underwrite, and track buy-and-hold rental properties with public data",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "MsPinckney/Try-a-Day-Career-Support": {
+  "pushed": "2026-12-09",
+  "desc": "A tool to help students and parents learn about potential careers.",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "ovulndeveloper/darkweb-monitor-research": {
+  "pushed": "2026-12-06",
+  "desc": "A maintained, deduplicated index of dark-web monitoring, OSINT, leak-site and privacy resources - URL-only, evidence-linked, no payloads.",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "Forestrunner51/GlobalJobs-HotSpot": {
+  "pushed": "2026-11-27",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "alphapapi-ctrl/TradingJournal": {
+  "pushed": "2026-11-11",
+  "desc": "Trading Journal & Reporting",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "amuhammadwaseem867-ctrl/trendwarden": {
+  "pushed": "2026-11-07",
+  "desc": "trading bot ",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "martos00/bot-trading": {
+  "pushed": "2026-11-16",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "nikvn89/genoracle-market": {
+  "pushed": "2026-10-06",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "arthrod/Legal-API": {
+  "pushed": "2026-07-26",
+  "desc": "Super-Legal-Inference",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "raghvendramishra1980/CortexAI_7_18": {
+  "pushed": "2026-07-19",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "dsilberschmidt/ExternalAdapterInflation": {
+  "pushed": "2026-04-18",
+  "desc": "Chainlink external adapter for accumulated historical USD inflation",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "docusign/mcp-agent-foundry-procurement-python": {
+  "pushed": "2026-04-08",
+  "desc": "Showcasing Price Adjustment agent using MCP server from Docusign",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "anahitaafsh/foundry-docusign-demo": {
+  "pushed": "2026-03-31",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "Justme-Cliff/Investing-ML": {
+  "pushed": "2026-03-15",
+  "desc": "Free open source quantitative stock analysis platform. Hedge fund level scoring, valuation, risk and portfolio construction for retail investors.",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "maykonlincolnusa/Urban-Intelligence-AI": {
+  "pushed": "2026-03-11",
+  "desc": "Urban Intelligence AI centralizes, processes, and analyzes these datasets at city scale to deliver real-time and predictive insights that transform how cities a",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "thecrackofdan/QiPX": {
+  "pushed": "2026-01-29",
+  "desc": "Qi Price Index - Real-world purchasing power of Qi on Quai Network",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "Ejected-Media/Phoenix_Community_Job_Hub": {
+  "pushed": "2025-11-25",
+  "desc": "~",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "siddharth786s1/AI-Powered-Career-Path-Recommender": {
+  "pushed": "2025-11-24",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "EKI-INDRADI/EKI-INDRADI": {
+  "pushed": "2024-11-04",
+  "desc": "EKI INDRADI PROFILE",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ },
+ "jflunker/Jflunker_PNASH": {
+  "pushed": "2022-05-28",
+  "desc": "",
+  "queries": [
+   "bls.gov smart contract in:readme"
+  ]
+ }
+}

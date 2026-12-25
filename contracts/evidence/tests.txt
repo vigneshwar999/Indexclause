@@ -1,0 +1,131 @@
+
+> indexclause-contracts@0.1.0 test
+> node script/forge.mjs test
+
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 8.63s
+Compiler run successful!
+
+Ran 4 tests for test/Attacks.t.sol:AttacksTest
+[PASS] test_callingBackWhileGettingChange() (gas: 2406088)
+[PASS] test_contractWalletsCannotPayTheFee() (gas: 1589759)
+[PASS] test_plainTransfersAreRefused() (gas: 38010)
+[PASS] test_tokenThatCallsBackDuringAPayment() (gas: 2044022)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 5.93s (166.62ms CPU time)
+
+Ran 43 tests for test/IndexClause.t.sol:IndexClauseTest
+[PASS] testFuzz_matchesPlainMaths(uint64,uint32,uint32,uint32,uint32) (runs: 2000, μ: 1870481, ~: 1876501)
+[PASS] test_aChangeThatFellDueBeforeTheEndCanStillBeWorkedOut() (gas: 1923261)
+[PASS] test_adjustingEarlyTwiceOrAStepThatDoesNotExist() (gas: 1963578)
+[PASS] test_agreedNumbersMustBeSensible() (gas: 1827275)
+[PASS] test_anActiveAgreementCannotBeWithdrawn() (gas: 1066522)
+[PASS] test_anAmountOverTheLimitBecomesZeroAndTheOtherPartySeesIt() (gas: 1314144)
+[PASS] test_bothPartiesCanCarryOnWhenNoProofEverArrives() (gas: 1514826)
+[PASS] test_cannotReuseSomeoneElsesEncryptedAmount() (gas: 183993)
+[PASS] test_cannotSignBeforeTheStartingIndexIsProven() (gas: 1093228)
+[PASS] test_cap() (gas: 1844681)
+[PASS] test_chargesTheLivePriceAndReturnsTheRest() (gas: 1879132)
+[PASS] test_disputedMonthPausesUntilBothAgree() (gas: 2299937)
+[PASS] test_disputedStartingMonthPausesToo() (gas: 1611726)
+[PASS] test_eachPartyCanAddOneReaderPerAmount() (gas: 2138455)
+[PASS] test_eitherPartyCanWithdrawAnOfferButNotAStranger() (gas: 1534013)
+[PASS] test_endDateNeedsNoTransaction() (gas: 1178479)
+[PASS] test_endingNeedsBoth() (gas: 1613390)
+[PASS] test_fallingIndexLowersTheAmountWhenTheFloorAllowsIt() (gas: 1840492)
+[PASS] test_floorStopsAFallingIndexLoweringTheAmount() (gas: 1840303)
+[PASS] test_largestAmountTimesLargestRiseDoesNotOverflow() (gas: 1851162)
+[PASS] test_laterStepsStartFromTheOriginalAmount() (gas: 2682567)
+[PASS] test_missingMonth_neighbourMeanRule() (gas: 1916856)
+[PASS] test_missingMonth_previousMonthRule() (gas: 2129146)
+[PASS] test_missingMonth_waitRuleNeedsTheSameNumberFromBoth() (gas: 2217229)
+[PASS] test_neighbourMeanAcrossTheNewYear() (gas: 2398475)
+[PASS] test_nothingIsActiveUntilTheOtherPartySigns() (gas: 1101541)
+[PASS] test_offersExpireOnTheFirstDueDate() (gas: 1023369)
+[PASS] test_onlyTheOtherPartyCanSignAndOnlyWhatTheySaw() (gas: 1215026)
+[PASS] test_partiesCannotOverrideAProvenNumber() (gas: 1112585)
+[PASS] test_paymentThatCoversTheAmount() (gas: 3265942)
+[PASS] test_paymentUsesTheRaisedAmount() (gas: 4001142)
+[PASS] test_paymentWithTooLittleMoneyMovesNothingAndSaysSo() (gas: 2213088)
+[PASS] test_previousMonthRuleStopsAtADisputedMonth() (gas: 1968107)
+[PASS] test_previousMonthRuleWalksBackOverTheNewYear() (gas: 1581059)
+[PASS] test_referenceCalculationWithRealBlsNumbers() (gas: 1827959)
+[PASS] test_refundFailureStopsTheTransaction() (gas: 1040479488)
+[PASS] test_refusesAnUnknownChain() (gas: 330103)
+[PASS] test_refusesTooLittle() (gas: 151264)
+[PASS] test_rejectsBadTerms() (gas: 2040712)
+[PASS] test_strangersCanTriggerButNeverRead() (gas: 1891684)
+[PASS] test_tokenRules() (gas: 2097076)
+[PASS] test_unprovenMonthNeverGuessed() (gas: 1140814)
+[PASS] test_whoCanPayAndWhen() (gas: 3085772)
+Suite result: ok. 43 passed; 0 failed; 0 skipped; finished in 6.20s (6.08s CPU time)
+
+Ran 4 tests for test/PrimusProofVerifier.t.sol:PrimusProofVerifierTest
+[PASS] testFuzz_agreesWithPrimusSource((address,(string,string,string,string),(string,string,string)[],string,string,uint64,string,(address,string)[],bytes[]),uint8,bytes) (runs: 2000, μ: 18240678, ~: 7754797)
+[PASS] test_acceptsAGenuinePrimusProof() (gas: 2670721)
+[PASS] test_recordsGenuineBlsProofs() (gas: 3754439)
+[PASS] test_refusesAMissingAttestor() (gas: 115493)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 6.20s (6.31s CPU time)
+
+Ran 29 tests for test/IndexRegistry.t.sol:IndexRegistryTest
+[PASS] testFuzz_orderOfProofsNeverChangesTheStatus(uint8[4],uint32[4],uint256) (runs: 2000, μ: 3872537, ~: 3873350)
+[PASS] testFuzz_readsEveryValueExactly(uint32,uint16,uint8) (runs: 2000, μ: 295813, ~: 295602)
+[PASS] testFuzz_shortDataIsRefused(bytes) (runs: 2000, μ: 146153, ~: 145929)
+[PASS] testFuzz_whateverIsAcceptedIsExactlyWellFormed(uint256[3],bytes3,uint8) (runs: 2000, μ: 160740, ~: 152863)
+[PASS] test_acceptsPrimusCountFieldsInAnyOrder() (gas: 297688)
+[PASS] test_acceptsTheOtherProofMethod() (gas: 274533)
+[PASS] test_attestorComesFromTheSignatureNotTheList() (gas: 278579)
+[PASS] test_october2025IsNotPublishedAndNeverANumber() (gas: 268743)
+[PASS] test_publishedLateIsFineButWithdrawnIsADispute() (gas: 686638)
+[PASS] test_rejectsABundledSecondRequest() (gas: 233038)
+[PASS] test_rejectsANumberSwappedInThroughTheConditions() (gas: 475305)
+[PASS] test_rejectsARecutRequestThatKeepsAValidSignature() (gas: 154767)
+[PASS] test_rejectsARowNumberThatDoesNotMatch() (gas: 261703)
+[PASS] test_rejectsAnUnknownSigner() (gas: 125849)
+[PASS] test_rejectsAnotherSeriesInTheData() (gas: 151667)
+[PASS] test_rejectsBadData() (gas: 2617068)
+[PASS] test_rejectsDataChangedAfterSigning() (gas: 127088)
+[PASS] test_rejectsFieldsFromDifferentRows() (gas: 409673)
+[PASS] test_rejectsOddValues() (gas: 1798608)
+[PASS] test_rejectsOtherMethodHeaderAndBody() (gas: 375275)
+[PASS] test_rejectsOtherUrls() (gas: 984462)
+[PASS] test_rejectsPeriodsThatAreNotMonths() (gas: 1268143)
+[PASS] test_rejectsProofsFromTheFutureOrWithNoTime() (gas: 257857)
+[PASS] test_rejectsRenamedExtraOrMissingFields() (gas: 638529)
+[PASS] test_replayChangesNothing() (gas: 440173)
+[PASS] test_rowMayBeAnywhereInTheList() (gas: 275106)
+[PASS] test_storesAProvenValue() (gas: 282327)
+[PASS] test_twoDifferentValuesAreADispute() (gas: 690538)
+[PASS] test_unknownMonthIsUnknown() (gas: 15678)
+Suite result: ok. 29 passed; 0 failed; 0 skipped; finished in 6.20s (24.22s CPU time)
+
+Ran 2 tests for test/Invariants.t.sol:InvariantsTest
+[PASS] invariant_everythingHolds() (runs: 64, calls: 5120, reverts: 0)
+
+╭----------------+-----------+-------+---------+----------╮
+| Contract       | Selector  | Calls | Reverts | Discards |
++=========================================================+
+| InvariantsTest | adjustOne | 544   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | end       | 497   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | fund      | 493   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | offer     | 515   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | payOne    | 499   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | proveOne  | 521   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | settle    | 519   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | share     | 522   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | signOne   | 505   | 0       | 0        |
+|----------------+-----------+-------+---------+----------|
+| InvariantsTest | wait_     | 505   | 0       | 0        |
+╰----------------+-----------+-------+---------+----------╯
+
+[PASS] test_theRandomActionsReallyDoThings() (gas: 3055854)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 7.66s (7.60s CPU time)
+
+Ran 5 test suites in 7.67s (32.18s CPU time): 82 tests passed, 0 failed, 0 skipped (82 total tests)

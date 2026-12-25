@@ -1,0 +1,237 @@
+{
+  "steps": {
+    "deploy verifier": {
+      "ok": true,
+      "tx": "0xc40b65fecd3d29566f53596a963749800e34a91b48aec5617e4697906ad27adb",
+      "block": 150415004,
+      "gasUsed": "382741",
+      "feeWei": "38274100000000",
+      "seconds": 5.4,
+      "address": "0x6861016A788cDb20FD9838c1d5a0BCA0f2e73C1c"
+    },
+    "deploy registry": {
+      "ok": true,
+      "tx": "0x2336e2769d7f3f45a4a12c4a516a31029bfe84b2fab84205f19024b00a8565da",
+      "block": 150415017,
+      "gasUsed": "2089943",
+      "feeWei": "208994300000000",
+      "seconds": 9.8,
+      "address": "0x0510E502A9bA182190Aa4Fdf56e1531D40Bee884"
+    },
+    "deploy clause": {
+      "ok": true,
+      "tx": "0xf6295035ac79b58d20f6a83006e8176d5ec4274c1cfd0f3b0f4ed39ea5e646b4",
+      "block": 150415038,
+      "gasUsed": "3182810",
+      "feeWei": "318281000000000",
+      "seconds": 5.4,
+      "address": "0xD650ff7922d8B3aE1E18F88AF8b697A17f0704a6"
+    },
+    "deploy token": {
+      "ok": true,
+      "tx": "0x6fa805fdd656e49d192ac6834451dc8645512ef7bd7229fb8bdee316bebc73fb",
+      "block": 150415056,
+      "gasUsed": "894301",
+      "feeWei": "89430100000000",
+      "seconds": 9.8,
+      "address": "0xf492333e9132EEd158bc5EE1B87F422E8909AEb4"
+    },
+    "BLS proof 2025-M11": {
+      "ok": true,
+      "tx": "0x27981f254963ea1436b983ad4c208bc41fe9e96306c0bd1950a94d9c6092b358",
+      "block": 150415072,
+      "gasUsed": "204152",
+      "feeWei": "20415200000000",
+      "seconds": 5.7
+    },
+    "BLS proof 2026-M11": {
+      "ok": true,
+      "tx": "0x88cebccc3c4ddaf697a719c845e3c0b2e72f095a4dc4406f968fd68bef559f53",
+      "block": 150415085,
+      "gasUsed": "203789",
+      "feeWei": "20378900000000",
+      "seconds": 5.8
+    },
+    "landlord offers": {
+      "ok": true,
+      "tx": "0x91d0dde57812a76ef519976d5a93501a78ba1a5650a20276f4fc8c33d90a11ee",
+      "block": 150415128,
+      "gasUsed": "655833",
+      "feeWei": "65583300000000",
+      "seconds": 22.4
+    },
+    "tenant reads the amount before signing": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0x36f5f2ed820c58c643c4f00d77b9fa76e2612672e6bb61b8b0dc83c4a01e6602",
+      "seconds": 9.8
+    },
+    "tenant signs": {
+      "ok": true,
+      "tx": "0xfe35fa91c6308dbc0197988fa1015c2bca042216c4451263335232253648b2c6",
+      "block": 150415169,
+      "gasUsed": "57074",
+      "feeWei": "5707400000000",
+      "seconds": 5.6
+    },
+    "raise": {
+      "ok": true,
+      "tx": "0xd983a21ebd56b560e372df684aafe18f2394a45f4023443600119e6fe189e885",
+      "block": 150415391,
+      "gasUsed": "519404",
+      "feeWei": "51940400000000",
+      "seconds": 5.5
+    },
+    "tenant reads the new amount": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0x1113834ce14e2ac65e5515489035d82d7fb0e5b213e330640bbf615c8351cc22",
+      "seconds": 13
+    },
+    "landlord reads the new amount": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0x048bb217e3f2ce9dec79673c754e151c09b915ee36956ae4252b313ce57bfb1b",
+      "seconds": 6.2
+    },
+    "tenant gets too little test money": {
+      "ok": true,
+      "tx": "0x702ba7e09872b6ee448d51110583a6802d7b66b4db0fa4fdd656f2d95e95b719",
+      "block": 150415447,
+      "gasUsed": "185602",
+      "feeWei": "18560200000000",
+      "seconds": 5.5
+    },
+    "tenant lets the agreement move it": {
+      "ok": true,
+      "tx": "0xda6ffab2dab86c77b7ce045e74b8630d71b2a44ecc7d3daa9eabe140693f683c",
+      "block": 150415459,
+      "gasUsed": "46161",
+      "feeWei": "4616100000000",
+      "seconds": 5.4
+    },
+    "tenant pays without enough money": {
+      "ok": true,
+      "tx": "0x1bec8ebdd9c442fdb358541ff7791b15a4a9b582b5fef0ce9c107cf583e93219",
+      "block": 150415472,
+      "gasUsed": "758223",
+      "feeWei": "75822300000000",
+      "seconds": 5.8
+    },
+    "landlord reads: was the rent covered?": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0xfb00b1d1dd50ba9e9a4795fc404c96e7eafc1d3d06e457b99a8e7c9aec154245",
+      "seconds": 9.7
+    },
+    "tenant gets more test money": {
+      "ok": true,
+      "tx": "0xc09cab3fd4599bfc3dd05caa0da37c56fc14e80e3b5ea26201351540000de916",
+      "block": 150415507,
+      "gasUsed": "218792",
+      "feeWei": "21879200000000",
+      "seconds": 9.9
+    },
+    "tenant pays again": {
+      "ok": true,
+      "tx": "0xb8735f4911c9912f6d322e9c633e46b149b5e239c5cf3c891ed52bf8a7bcb3ba",
+      "block": 150415529,
+      "gasUsed": "830413",
+      "feeWei": "83041300000000",
+      "seconds": 5.7
+    },
+    "landlord reads again: was the rent covered?": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0xe1fa88c2d363583d789f6308f1cf817b5bd72e8ffee5c7e5f36430ac42850a2b",
+      "seconds": 7.9
+    },
+    "accountant gets gas money": {
+      "ok": true,
+      "tx": "0x452c621c85ae6eb70e919b2959bab4ae0e8dc595af14fea79cfb81800efd58fb",
+      "block": 150415560,
+      "gasUsed": "21000",
+      "feeWei": "2100000000000",
+      "seconds": 9.7
+    },
+    "tenant shares the new amount with an accountant": {
+      "ok": true,
+      "tx": "0x0b4fc2bdd07bcfd3e39bb9c1cdd3ffbb75696b627883ae2f0e7749dc700f1dee",
+      "block": 150415580,
+      "gasUsed": "91525",
+      "feeWei": "9152500000000",
+      "seconds": 5.3
+    },
+    "accountant reads the shared amount": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0x8df020211ee56b9869b23c0cf783114feeb53846fd2fc1afbaca8f6a6a802608",
+      "seconds": 6.3
+    },
+    "landlord reads what the first try moved": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0x4b7205e03f1cb50c2cb5408ec552439e36b797e0a61fbb7e56f7801acc481e49",
+      "seconds": 6.4
+    },
+    "landlord reads what the second try moved": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0x49eb48d8f3b9386d6bba1ca203336004dfda6995223b40903a939b1b14721f94",
+      "seconds": 6.3
+    }
+  },
+  "proofs": "SIMULATED: signed by our own landlord wallet, not by Primus",
+  "landlord": "0x5bdCDE0eC1F8da8ff35634cA617BD3a15f3B1Dff",
+  "tenant": "0x2819B8cb3f64c5FdCDB6006Effb5b6EF729f2CeA",
+  "startedAt": "2026-12-24T21:25:41.925Z",
+  "asked": {
+    "landlord offers": {
+      "tx": "0xae9471a155d2f98b56c390bda9bab0354883d7b7af8bb18df1e2cb2875dc9d6f"
+    },
+    "tenant reads the amount before signing": {
+      "tx": "0x36f5f2ed820c58c643c4f00d77b9fa76e2612672e6bb61b8b0dc83c4a01e6602"
+    },
+    "tenant reads the new amount": {
+      "tx": "0x1113834ce14e2ac65e5515489035d82d7fb0e5b213e330640bbf615c8351cc22"
+    },
+    "landlord reads the new amount": {
+      "tx": "0x048bb217e3f2ce9dec79673c754e151c09b915ee36956ae4252b313ce57bfb1b"
+    },
+    "landlord reads: was the rent covered?": {
+      "tx": "0xfb00b1d1dd50ba9e9a4795fc404c96e7eafc1d3d06e457b99a8e7c9aec154245"
+    },
+    "landlord reads again: was the rent covered?": {
+      "tx": "0xe1fa88c2d363583d789f6308f1cf817b5bd72e8ffee5c7e5f36430ac42850a2b"
+    },
+    "accountant reads the shared amount": {
+      "tx": "0x8df020211ee56b9869b23c0cf783114feeb53846fd2fc1afbaca8f6a6a802608"
+    },
+    "landlord reads what the first try moved": {
+      "tx": "0x4b7205e03f1cb50c2cb5408ec552439e36b797e0a61fbb7e56f7801acc481e49"
+    },
+    "landlord reads what the second try moved": {
+      "tx": "0x49eb48d8f3b9386d6bba1ca203336004dfda6995223b40903a939b1b14721f94"
+    }
+  },
+  "primus": [
+    {
+      "what": "request sent",
+      "tx": "0xae9471a155d2f98b56c390bda9bab0354883d7b7af8bb18df1e2cb2875dc9d6f"
+    },
+    {
+      "what": "vouched for",
+      "tx": "0xf5bf662a65e44cba4b60e7ed3fb26ac4000e301c0fd28bf574b0ab020f234d78"
+    }
+  ],
+  "dueAt": 1798147715,
+  "id": "1",
+  "publicSum": {
+    "indexNow": 336040,
+    "indexBase": 324122,
+    "multiplier": 336040,
+    "divisor": 324122
+  },
+  "stranger": "ACLNotAllowed",
+  "accountantAndStartingAmount": "ACLNotAllowed"
+}

@@ -1,0 +1,48 @@
+{
+  "row": 13,
+  "mode": "proxytls",
+  "proof": {
+    "recipient": "0x0000000000000000000000000000000000000000",
+    "request": {
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0",
+      "header": "",
+      "method": "GET",
+      "body": ""
+    },
+    "reponseResolve": [
+      {
+        "keyName": "seriesID",
+        "parseType": "",
+        "parsePath": "$.Results.series[0].seriesID"
+      },
+      {
+        "keyName": "year",
+        "parseType": "",
+        "parsePath": "$.Results.series[0].data[13].year"
+      },
+      {
+        "keyName": "period",
+        "parseType": "",
+        "parsePath": "$.Results.series[0].data[13].period"
+      },
+      {
+        "keyName": "value",
+        "parseType": "",
+        "parsePath": "$.Results.series[0].data[13].value"
+      }
+    ],
+    "data": "{\"period\":\"M11\",\"seriesID\":\"CUUR0000SA0\",\"value\":\"324.122\",\"year\":\"2025\"}",
+    "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$.Results.series[0].seriesID\",\"reveal_id\":\"seriesID\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.Results.series[0].data[13].year\",\"reveal_id\":\"year\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.Results.series[0].data[13].period\",\"reveal_id\":\"period\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.Results.series[0].data[13].value\",\"reveal_id\":\"value\"}]",
+    "timestamp": 1798193114374,
+    "additionParams": "{\"algorithmType\":\"proxytls\"}",
+    "attestors": [
+      {
+        "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+        "url": "https://primuslabs.xyz"
+      }
+    ],
+    "signatures": [
+      "0xc8e40b89de4a4d572e2005e16abd408612246b23c0413bd5011c4101f161ea505ab7187a1c7f74a2ba75c438a870c9b6d13b59e385e81517764abbcf89959ddc1c"
+    ]
+  }
+}

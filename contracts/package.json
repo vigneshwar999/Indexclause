@@ -1,0 +1,23 @@
+{
+  "name": "indexclause-contracts",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "devDependencies": {
+    "@foundry-rs/anvil": "1.7.1",
+    "@foundry-rs/cast": "1.7.1",
+    "@foundry-rs/forge": "1.7.1",
+    "@openzeppelin/contracts": "5.4.0",
+    "ethers": "6.15.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.11.0",
+    "@openzeppelin/contracts-upgradeable": "5.4.0",
+    "@primuslabs/zktls-contracts": "0.1.0"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node script/forge.mjs build",
+    "test": "node script/forge.mjs test",
+    "test:fork": "node script/forge.mjs --fork test --match-path \"test/fork/*\" --fork-url https://bsc-testnet-rpc.publicnode.com -vv",
+    "story": "node script/local-story.mjs"
+  }
+}

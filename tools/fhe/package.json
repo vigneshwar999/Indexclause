@@ -1,0 +1,20 @@
+{
+  "name": "indexclause-fhe-tools",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@primuslabs/fhetransform-sdk": "0.4.7",
+    "dotenv": "17.2.1",
+    "ethers": "6.15.0"
+  },
+  "scripts": {
+    "new-wallet": "node new-wallet.mjs",
+    "rehearse": "node rehearse.mjs",
+    "testnet": "node testnet.mjs"
+  }
+}

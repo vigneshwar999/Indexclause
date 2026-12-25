@@ -1,0 +1,19 @@
+   1s landlord 0x5bdCDE0eC1F8da8ff35634cA617BD3a15f3B1Dff 0.1 test BNB
+   1s tenant   0x2819B8cb3f64c5FdCDB6006Effb5b6EF729f2CeA 0.0 test BNB
+   1s BLS proofs ready: none
+   2s ok   tenant gets its share 0x20ffd4d0159c8423713b41330b693476faf4523382d65048ffc1bf19b173c020
+   7s ok   deploy verifier 0x3bd56be1aaac31fd8ce97be10d0d4f0adeea38c2c537a508ebeb3924db40cdc2 gas 382741
+  13s ok   deploy registry 0x39299a15b609755f078b5971875f15284dad41cd56922d0fb2f53c81dabfd403 gas 2089943
+  23s ok   deploy clause 0xe55aea6624e38e90be8905c78d4215028cdc93ce13952fb3fd2cb8d0021b1e5f gas 3182810
+  28s ok   deploy token 0x14afe773fdfec244a6d70aae66ea7dab7e5aeeae708982abf275133bfb204290 gas 894301
+USE mcl::BN_SNARK1
+  36s       encrypted on this computer 
+  43s       request sent {"tx":"0xe6e6dbce2451e2334844f0c9504bdfce017530ce2767a29c24e7818aff963e4b","id":"2239","gasUsed":"1337770"}
+  43s       vouched for {"tx":"0xbec4a4f35e5f942131330b760f3d500ad3017362ec0eed23b9826221422c7073"}
+  49s ok   landlord offers 0x7c96bffbbb68fde7151f18cd659c623412f6ea3e91e47f981bdcd989169dfa90 gas 655857
+  50s       ready to read 
+  55s       request sent {"tx":"0x3e18fbe76c53c1892954dde4987c66387f77c34d06da7dec14cd31f1e7f85f70","id":"904625697166532776746648320380374280103671755200316906558262375061821332462","gasUsed":"744289"}
+  56s       opened on this computer 
+  56s ok   tenant reads the amount before signing: matches the plain sum, in 6.8 s
+  56s stopped here, as asked. The rest needs the BLS proofs
+  56s spent 0.0010388711 test BNB

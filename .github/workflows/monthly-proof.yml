@@ -1,0 +1,27 @@
+# Records each new official number soon after BLS publishes it. BLS usually publishes between the 10th and the 18th.
+# Needs three repository secrets: PRIMUS_APP_ID, PRIMUS_APP_SECRET and RECORDER_KEY (a test wallet with a little test BNB, nothing else).
+name: monthly proof
+on: { schedule: [{ cron: '17 15 10-18 * *' }], workflow_dispatch: {} }
+permissions: { contents: write, issues: write }
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts
+        working-directory: tools/proof
+      - run: node record-month.cjs --send
+        working-directory: tools/proof
+        env: { APP_ID: '${{ secrets.PRIMUS_APP_ID }}', APP_SECRET: '${{ secrets.PRIMUS_APP_SECRET }}', RECORDER_KEY: '${{ secrets.RECORDER_KEY }}' }
+      - name: Keep the new proof
+        run: |
+          git add web/public/proofs tools/proof/proof-*.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Record a new official number"
+          git push
+      - name: Report a failure openly
+        if: failure()
+        run: gh issue create --title "The monthly proof failed on $(date -u +%F)" --body "A new official number may be missing on the chain. Agreements that need it will wait. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

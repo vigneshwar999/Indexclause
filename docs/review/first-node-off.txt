@@ -1,0 +1,7 @@
+  15s ok   tenant opens in 12.7 s and sees $2,000.00, $2,073.54, $0.00, $2,073.54, $2,073.54, $0.00, $2,073.54, $2,073.54
+  15s ok   tenant: no amount in 59 requests, the console, the address or storage. Contacted only localhost:3300, bsc-testnet-rpc.publicnode.com, data-seed-prebsc-1-s1.bnbchain.org:8545
+  27s ok   landlord opens in 12.1 s and sees $2,000.00, $2,073.54, $0.00, $2,073.54, $2,073.54, $0.00, $2,073.54, $2,073.54
+  27s ok   landlord: no amount in 60 requests, the console, the address or storage. Contacted only localhost:3300, bsc-testnet-rpc.publicnode.com, data-seed-prebsc-1-s1.bnbchain.org:8545
+  37s ok   auditor opens in 9.0 s and sees $2,073.54
+  37s ok   auditor: no amount in 52 requests, the console, the address or storage. Contacted only localhost:3300, bsc-testnet-rpc.publicnode.com, data-seed-prebsc-1-s1.bnbchain.org:8545
+  37s done

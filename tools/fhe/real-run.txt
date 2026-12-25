@@ -1,0 +1,65 @@
+[BNB TESTNET]    1s landlord 0x5bdCDE0eC1F8da8ff35634cA617BD3a15f3B1Dff 0.0912800904 test BNB
+[BNB TESTNET]    1s tenant   0x2819B8cb3f64c5FdCDB6006Effb5b6EF729f2CeA 0.0025499343 test BNB
+[BNB TESTNET]    1s BLS proofs ready: 2025-M11, 2026-M11, 2025-M10
+[BNB TESTNET]    7s ok   deploy verifier 0x8b486dbbd58d2594f42fe20027dabcd2910a7e1969275d9dcddbebacc0886a67 gas 382741
+[BNB TESTNET]   17s ok   deploy registry 0x1360bfd08b2c1ff34d1db440ca274e751b184afbd3c4dd0c0b9243c526a254c3 gas 2089943
+[BNB TESTNET]   27s ok   deploy clause 0x8be56cb4c78a284541e30ea5d96d95d05439f625e7c7806073c43e88382e9e44 gas 3182810
+[BNB TESTNET]   33s ok   deploy token 0x5cf4a908146ec9bddd37f497dd2f50ed6f3cd32241bf4541c5a891afee8271dc gas 894301
+[BNB TESTNET]   38s ok   BLS proof 2025-M11 0x3e8eae9de7044d060e92d95714b4f992c0c238363e4fc4fad25b4148c09c2201 gas 204248
+[BNB TESTNET]   44s ok   BLS proof 2026-M11 0x372aff21ea310c36657e36c82e2dc873200bce6b04fa39edee663507b1dbad63 gas 203897
+USE mcl::BN_SNARK1
+[BNB TESTNET]   47s       encrypted on this computer 
+[BNB TESTNET]   52s       request sent {"tx":"0xf2b553799170d19cbc097156e2b31e6bf6722c86909c7f0911a2ec5b42f6f359","id":"2241","gasUsed":"1338010"}
+[BNB TESTNET]   53s       vouched for {"tx":"0xdbac61437d0388b68c11a3b6f8264238e53310ee1615ea24be5914a96d886b03"}
+[BNB TESTNET]   59s ok   landlord offers 0x92a189bdfb91af347846352d234a7eb18aa7e523542d6d5e9d7ec6dd4a527793 gas 655857
+[BNB TESTNET]   61s       ready to read 
+[BNB TESTNET]   67s       request sent {"tx":"0xa68c65f4046313550aa0bf27281611fe9bce50062c474be2567bddffd82f296d","id":"904625697166532776746648320380374280103671755200316906558262375061821332471","gasUsed":"744289"}
+[BNB TESTNET]   67s       opened on this computer 
+[BNB TESTNET]   67s ok   tenant reads the amount before signing: decrypted 2000.00, plain sum 2000.00, in 8.3 s
+[BNB TESTNET]   73s ok   tenant signs 0xfec9eb3386d9528604fb9ee072ccc651e9929e11dde3e7abf69154b64604bf42 gas 57062
+[BNB TESTNET]   73s      the raise is due in 100 s
+[BNB TESTNET]  103s      the raise is due in 70 s
+[BNB TESTNET]  134s      the raise is due in 39 s
+[BNB TESTNET]  165s      the raise is due in 8 s
+[BNB TESTNET]  179s ok   raise 0x2249ed5a0730f3b3bd61fa87e1d27176ad334ebcb5861b7e89faa385dce5a5c2 gas 519404
+[BNB TESTNET]  185s       ready to read 
+[BNB TESTNET]  195s       request sent {"tx":"0xe24e019d47a5035f849254ce338f1c9dbc48d4a2ab0dc4e6e7446939fb8ea40b","id":"904625697166532776746648320380374280103671755200316906558262375061821332472","gasUsed":"744289"}
+[BNB TESTNET]  196s       opened on this computer 
+[BNB TESTNET]  196s ok   tenant reads the new amount: decrypted 2073.54, plain sum 2073.54, in 16.5 s
+[BNB TESTNET]  196s       ready to read 
+[BNB TESTNET]  202s       request sent {"tx":"0x135e23a4b24690e4533062e0dc8d21fff0afe1581d0acbe6f3c1b087fde07903","id":"904625697166532776746648320380374280103671755200316906558262375061821332473","gasUsed":"744253"}
+[BNB TESTNET]  202s       opened on this computer 
+[BNB TESTNET]  202s ok   landlord reads the new amount: decrypted 2073.54, plain sum 2073.54, in 6.3 s
+[BNB TESTNET]  203s ok   a stranger is refused by Primus: ACLNotAllowed
+[BNB TESTNET]  208s ok   tenant gets too little test money 0xcfbedeab38281583e4d2b0282a5b5eb34672a14dc9632a195658ec43792076cb gas 168502
+[BNB TESTNET]  214s ok   tenant lets the agreement move it 0x4643e5fe61af83b8f4f6de7d16e58897eafe19ba05b3f4bc23a20e539141041d gas 46161
+[BNB TESTNET]  221s ok   tenant pays without enough money 0xaffba3ce0586da21cac62c05b0cb78f0c4bcffb365774dd0dc1a96d436925d50 gas 758223
+[BNB TESTNET]  223s       ready to read 
+[BNB TESTNET]  229s       request sent {"tx":"0x9f77b664d898efdb5b1c99e2ed115565037b104977c3997f5b7e9cf10bf5fe6e","id":"904625697166532776746648320380374280103671755200316906558262375061821332474","gasUsed":"744253"}
+[BNB TESTNET]  230s       opened on this computer 
+[BNB TESTNET]  230s ok   landlord reads: was the rent covered?: decrypted no, plain sum no, in 8.7 s
+[BNB TESTNET]  235s ok   tenant gets more test money 0x08433560d5a08907db8c7a6b9ea4bc4bf8b837c54c0f6d8b048987f481a1ab67 gas 218792
+[BNB TESTNET]  241s ok   tenant pays again 0x95d5f85f92a1557634a7588d4807cccb19b19d6ea6a8dc67390a4aa683003cbe gas 830413
+[BNB TESTNET]  242s       ready to read 
+[BNB TESTNET]  248s       request sent {"tx":"0xa27fb4c543763ad8325c8e46ca791e9b358209f6a3b9cb71fa32c13f4469bbb4","id":"904625697166532776746648320380374280103671755200316906558262375061821332475","gasUsed":"744253"}
+[BNB TESTNET]  248s       opened on this computer 
+[BNB TESTNET]  248s ok   landlord reads again: was the rent covered?: decrypted yes, plain sum yes, in 6.6 s
+[BNB TESTNET]  249s       ready to read 
+[BNB TESTNET]  259s       request sent {"tx":"0xe5ad31cc3447e40a39a32072a8b3c3cef3f6d4c20cffa8a157aa1b48bf411641","id":"904625697166532776746648320380374280103671755200316906558262375061821332476","gasUsed":"744265"}
+[BNB TESTNET]  259s       opened on this computer 
+[BNB TESTNET]  259s ok   landlord reads what the first try moved: decrypted 0.00, plain sum 0.00, in 10.9 s
+[BNB TESTNET]  260s       ready to read 
+[BNB TESTNET]  265s       request sent {"tx":"0x30462ed4855c0f91f65623a718f970cb6f1d77bb427f3279542f7cb443619a7a","id":"904625697166532776746648320380374280103671755200316906558262375061821332477","gasUsed":"744265"}
+[BNB TESTNET]  266s       opened on this computer 
+[BNB TESTNET]  266s ok   landlord reads what the second try moved: decrypted 2073.54, plain sum 2073.54, in 6.4 s
+[BNB TESTNET]  276s ok   accountant gets gas money 0x653ce47deea522f02cbec81741db9cf2a9f19a76d9094203b4cb190e3eb1a424 gas 21000
+[BNB TESTNET]  282s ok   tenant shares the new amount with an accountant 0x4e2052674a6f7bff47476843f552b72a8f0da53e37f93274afe7c23d0f5ca14d gas 91525
+[BNB TESTNET]  282s       ready to read 
+[BNB TESTNET]  293s       request sent {"tx":"0xbe02997f481338799a0be25c5b299624b005e19279041b22900fb03ad96a3ff6","id":"904625697166532776746648320380374280103671755200316906558262375061821332478","gasUsed":"744277"}
+[BNB TESTNET]  293s       opened on this computer 
+[BNB TESTNET]  293s ok   accountant reads the shared amount: decrypted 2073.54, plain sum 2073.54, in 11.7 s
+[BNB TESTNET]  294s ok   the accountant is refused the starting amount: ACLNotAllowed
+[BNB TESTNET]  299s ok   BLS proof 2025-M10 0xf77a2111f34c332c6935860b5afd94589d71fd20b33b33b5f70ad24595c18bf7 gas 199293
+[BNB TESTNET]  300s ok   October 2025 is recorded as not published, with no number
+[BNB TESTNET]  300s done {"indexNow":336040,"indexBase":324122,"multiplier":336040,"divisor":324122}
+[BNB TESTNET]  300s spent 0.0051472049 test BNB

@@ -1,0 +1,89 @@
+[REHEARSAL]  12s --- run 1: the private half only
+[REHEARSAL]  13s ok   deploy verifier 0x842bc81d7ff36c26f10ccaed7390ed4f1af83f0f65e53e288002bc9f46bd9372 gas 382741
+[REHEARSAL]  13s ok   deploy registry 0xa2d6df99bd5e60a5b29cccd0698c6b4083ce2c592b02b470fa9d69095229448f gas 2089943
+[REHEARSAL]  14s ok   deploy clause 0x37c9fa3a595881be89747c1902379698dc5eb7810b03ca28ca5ec475b498a6b1 gas 3182810
+[REHEARSAL]  14s ok   deploy token 0x41232ff180f66cdcf5bab8c283b7ceedc2d14ea0b6021f8e44a40c9eda92b8e3 gas 894301
+USE mcl::BN_SNARK1
+[REHEARSAL]  17s       encrypted on this computer 
+[REHEARSAL]  19s       request sent {"tx":"0x0e16b13b5a7509197445a374e7021cbc308b8e00cf36befe9569db8a209a1216","id":"2241","gasUsed":"1338250"}
+[REHEARSAL]  24s       vouched for {"tx":"0xa21b739a66e55afd25bf4e68854d320f10b967f8932ca3ebe9a2add297fc1a1c"}
+[REHEARSAL]  31s ok   landlord offers 0x13f3d60d1dcd12daab64e4f76cd07c9e2b90e7f86bd224e10d16968c5eacef30 gas 655737
+[REHEARSAL]  43s ok   Primus's real contract accepted this reader's request
+[REHEARSAL]  43s --   tenant reads the amount before signing: nobody can answer in a rehearsal
+[REHEARSAL]  43s stopped here, as asked. The rest needs the BLS proofs
+[REHEARSAL]  43s --- an hour passes, then run 2 carries on from the saved file
+[REHEARSAL]  44s ok   BLS proof 2025-M11 0x9312672b2e08a2690e581a648a7acbb57bd6c85c9f640ac0224804616e26c6d5 gas 204152
+[REHEARSAL]  44s ok   BLS proof 2026-M11 0xa59a4ed4ebd871bfe2d9f67107df54a14e19a1410e567b61e06347763991ddfc gas 203789
+[REHEARSAL]  45s --   the earlier offer has expired, so the landlord makes a new one
+[REHEARSAL]  46s       encrypted on this computer 
+[REHEARSAL]  47s       request sent {"tx":"0x4868072814d6eacc9dbbc87340fbb017cf02fa362c6a48a6a93c0befc0850e38","id":"2242","gasUsed":"1337200"}
+[REHEARSAL]  52s       vouched for {"tx":"0x7eab61a91108f90f79d7833744ec8de4af104f930876f2bae7a46f0752d42175"}
+[REHEARSAL]  54s ok   landlord offers 0xa19995b1167f2f8e8079db2ee98ccf57990e2481017d509da7aaf87e26c7ce12 gas 621537
+[REHEARSAL]  63s ok   Primus's real contract accepted this reader's request
+[REHEARSAL]  63s --   tenant reads the amount before signing: nobody can answer in a rehearsal
+[REHEARSAL]  64s ok   tenant signs 0x9a9e128a22519e25e6c49f331f300722c6078d25171bb9c937e961c8f8c7eadd gas 57074
+[REHEARSAL]  66s ok   raise 0xbe6d3202a8d49c939e03c2497d012c3177c150c1abf8027d21b8a9aeaba96d4f gas 502304
+[REHEARSAL]  75s ok   Primus's real contract accepted this reader's request
+[REHEARSAL]  75s --   tenant reads the new amount: nobody can answer in a rehearsal
+[REHEARSAL]  83s ok   Primus's real contract accepted this reader's request
+[REHEARSAL]  83s --   landlord reads the new amount: nobody can answer in a rehearsal
+[REHEARSAL]  84s ok   a stranger is refused by Primus: ACLNotAllowed
+[REHEARSAL]  85s ok   tenant gets too little test money 0xfcb09a8cce78be59441a90ca90350aa035ffda0991130dc432cf0eeea9ba52cb gas 185602
+[REHEARSAL]  85s ok   tenant lets the agreement move it 0xb6333e5247612155e7dac1c2449f8df045db5e84cdd7092521f39e634ac8e454 gas 46161
+[REHEARSAL]  90s ok   tenant pays without enough money 0xf429a86d78effb8580329f6d2f41e61639ce6a3e9b9de259b358e8f26c08ae7d gas 758223
+[REHEARSAL]  99s ok   Primus's real contract accepted this reader's request
+[REHEARSAL]  99s --   landlord reads: was the rent covered?: nobody can answer in a rehearsal
+[REHEARSAL] 100s ok   tenant gets more test money 0x9fff05dca2077e5959fc79b5fcecec45cc4dd4b55ead118338a5321591b17459 gas 201692
+[REHEARSAL] 104s ok   tenant pays again 0x067701c39ca7ca1d0e3ebe7f7feb623a090ad57081b3d6c2b75ddfbce5029896 gas 813313
+[REHEARSAL] 113s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 113s --   landlord reads again: was the rent covered?: nobody can answer in a rehearsal
+[REHEARSAL] 123s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 123s --   landlord reads what the first try moved: nobody can answer in a rehearsal
+[REHEARSAL] 133s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 133s --   landlord reads what the second try moved: nobody can answer in a rehearsal
+[REHEARSAL] 133s ok   accountant gets gas money 0x29071a519d20277e3938c39e799979b0baa6ea724bd05bea9e428b92308724a1 gas 21000
+[REHEARSAL] 134s ok   tenant shares the new amount with an accountant 0x2b45b71d8b28509a79ca412a498fe17229d1bc2f07e226439a66d4fdf0aae334 gas 91525
+[REHEARSAL] 141s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 141s --   accountant reads the shared amount: nobody can answer in a rehearsal
+[REHEARSAL] 142s ok   the accountant is refused the starting amount: ACLNotAllowed
+[REHEARSAL] 142s ok   BLS proof 2025-M10 0xe8b406e99bc29da06b36969241798cfa016df879b1ab8cd55171a4296122abcc gas 199185
+[REHEARSAL] 142s ok   October 2025 is recorded as not published, with no number
+[REHEARSAL] 142s done {"indexNow":336040,"indexBase":324122,"multiplier":336040,"divisor":324122}
+[REHEARSAL] 142s --- run 3: everything is done, so nothing may be sent
+[REHEARSAL] 142s --   tenant reads the amount before signing: nobody can answer in a rehearsal
+[REHEARSAL] 142s --   tenant reads the new amount: nobody can answer in a rehearsal
+[REHEARSAL] 142s --   landlord reads the new amount: nobody can answer in a rehearsal
+[REHEARSAL] 143s ok   a stranger is refused by Primus: ACLNotAllowed
+[REHEARSAL] 143s --   landlord reads: was the rent covered?: nobody can answer in a rehearsal
+[REHEARSAL] 143s --   landlord reads again: was the rent covered?: nobody can answer in a rehearsal
+[REHEARSAL] 143s --   landlord reads what the first try moved: nobody can answer in a rehearsal
+[REHEARSAL] 143s --   landlord reads what the second try moved: nobody can answer in a rehearsal
+[REHEARSAL] 143s --   accountant reads the shared amount: nobody can answer in a rehearsal
+[REHEARSAL] 143s ok   the accountant is refused the starting amount: ACLNotAllowed
+[REHEARSAL] 143s ok   October 2025 is recorded as not published, with no number
+[REHEARSAL] 143s done {"indexNow":336040,"indexBase":324122,"multiplier":336040,"divisor":324122}
+[REHEARSAL] 143s ok   nothing was sent twice. Landlord transactions: 6 then 18
+[REHEARSAL] 145s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 145s --   tenant reads the amount before signing: nobody can answer in a rehearsal
+[REHEARSAL] 146s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 146s --   tenant reads the new amount: nobody can answer in a rehearsal
+[REHEARSAL] 148s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 148s --   landlord reads the new amount: nobody can answer in a rehearsal
+[REHEARSAL] 149s ok   a stranger is refused by Primus: ACLNotAllowed
+[REHEARSAL] 150s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 150s --   landlord reads: was the rent covered?: nobody can answer in a rehearsal
+[REHEARSAL] 152s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 152s --   landlord reads again: was the rent covered?: nobody can answer in a rehearsal
+[REHEARSAL] 154s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 154s --   landlord reads what the first try moved: nobody can answer in a rehearsal
+[REHEARSAL] 156s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 156s --   landlord reads what the second try moved: nobody can answer in a rehearsal
+[REHEARSAL] 157s ok   Primus's real contract accepted this reader's request
+[REHEARSAL] 157s --   accountant reads the shared amount: nobody can answer in a rehearsal
+[REHEARSAL] 157s ok   the accountant is refused the starting amount: ACLNotAllowed
+[REHEARSAL] 157s ok   October 2025 is recorded as not published, with no number
+[REHEARSAL] 157s done {"indexNow":336040,"indexBase":324122,"multiplier":336040,"divisor":324122}
+[REHEARSAL] 157s ok   a restart waits for the 9 requests already sent instead of paying again
+[REHEARSAL] 157s gas for our own steps, one pass 10455352
+[REHEARSAL] 157s saved values that only contain the digits: /steps/BLS proof 2025-M11/feeWei=204152000000000, /steps/tenant gets too little test money/feeWei=185602000000000, /steps/tenant gets more test money/feeWei=201692000000000
+[REHEARSAL] 157s ok   no amount in the saved file

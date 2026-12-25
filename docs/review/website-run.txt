@@ -1,0 +1,15 @@
+   9s ok   tenant gets test dollars, on the website 0xfe3298a66ac7d5460e9d503749ddc5d2ea79a7a0c75239fc91e3d24700b699be
+  14s ok   tenant gives permission for one hour, on the website 0xaa5f3b5d0ca7a9bdb7944022bb3672573f9c518e78de48e8a7072f6bdf1a06cb
+  19s ok   tenant pays, on the website 0xfde5c4eb3b85d1235596678a25683904ade3ecfa17f5a8078dc2782b16541f08
+  31s ok   tenant opens everything in 12.2 s
+  31s ok   decrypted: $2,000.00, $2,073.54, $0.00, $2,073.54, $2,073.54, $0.00, $2,073.54, $2,073.54 (made-up amounts)
+  32s ok   hiding hides, and showing again is free
+  32s ok   tenant: no amount in 71 requests, the console, the address or storage. Contacted only localhost:3300, bsc-testnet-rpc.publicnode.com
+  34s ok   reloading the page forgets the amounts
+  47s ok   landlord opens everything on a phone-sized screen in 12.3 s
+  52s ok   landlord shares the new amount, on the website 0x4eb5e7fefe22fbab64d79e6ee481234ca4410c9d3910bdd2442664c1de2f9afd
+  52s ok   landlord: no amount in 46 requests, the console, the address or storage. Contacted only localhost:3300, bsc-testnet-rpc.publicnode.com
+  62s ok   auditor opens it in 7.2 s
+  62s ok   auditor sees only that amount. Lines still hidden: 7
+  62s ok   auditor: no amount in 36 requests, the console, the address or storage. Contacted only localhost:3300, bsc-testnet-rpc.publicnode.com
+  62s done

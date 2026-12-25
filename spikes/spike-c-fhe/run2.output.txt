@@ -1,0 +1,100 @@
+started 2026-12-24T16:22:43.861Z mock mode: false
+2026-12-24 16:22:43.868	INFO		[FheTransformSDK.emitEvent] Event emitted {
+  type: 'encrypt:start',
+  dappAddress: '0xE20ec1de209D3E126e8396730F4D306012A889A0',
+  timestamp: 1798129363866
+}
+0.0s encrypt:start 
+2026-12-24 16:22:43.956	INFO		[FheTransformSDK.emitEvent] Event emitted {
+  type: 'getOrFetchPublickey:end',
+  durationMs: 81,
+  dappAddress: undefined,
+  timestamp: 1798129363956
+}
+0.1s getOrFetchPublickey:end 81 ms
+2026-12-24 16:22:43.971	INFO		Loading FHE WASM module...
+2026-12-24 16:22:44.430	INFO		[loadWasmModule] WASM loaded successfully in Node.js {
+  instanceType: 'object',
+  hasExports: true
+}
+2026-12-24 16:22:44.432	INFO		FHE WASM module initialized successfully
+USE mcl::BN_SNARK1
+2026-12-24 16:22:47.539	INFO		[FheTransformSDK.emitEvent] Event emitted {
+  type: 'encryptWithZk:end',
+  durationMs: 3579,
+  dappAddress: undefined,
+  timestamp: 1798129367538
+}
+3.7s encryptWithZk:end 3579 ms
+2026-12-24 16:22:47.540	INFO		[FheTransformSDK.emitEvent] Event emitted {
+  type: 'fetchInputProof:start',
+  dappAddress: undefined,
+  timestamp: 1798129367540
+}
+3.7s fetchInputProof:start 
+3.7s service: {"status":"start","operation":"INPUT_PROOF","elapsed":0}
+4.6s service: {"status":"post_202","operation":"INPUT_PROOF","jobId":"341e0320-bfe0-44c8-a870-546958972ede","elapsed":872}
+2026-12-24 16:22:48.557	WARN		[JazzAsyncRequest] Retryable FHE error {
+  operation: 'INPUT_PROOF',
+  jobId: '341e0320-bfe0-44c8-a870-546958972ede',
+  path: '/v2/input-proof',
+  code: 'NETWORK_ERROR',
+  message: 'Job still processing (202 Accepted)',
+  retryAfterMs: 500
+}
+4.7s service: {"status":"get_202","operation":"INPUT_PROOF","jobId":"341e0320-bfe0-44c8-a870-546958972ede","elapsed":1006}
+4.7s service: {"status":"get_error","error":"Job still processing (202 Accepted)","operation":"INPUT_PROOF","jobId":"341e0320-bfe0-44c8-a870-546958972ede","elapsed":1008}
+2026-12-24 16:22:48.559	WARN		[tryGetLoop] Retry failed (attempt 1, elapsed 136ms, nextInterval 500): Job still processing (202 Accepted)
+2026-12-24 16:22:48.560	WARN		[tryGetLoop] GET retry attempt failed {
+  jobId: '341e0320-bfe0-44c8-a870-546958972ede',
+  operation: 'INPUT_PROOF'
+}
+2026-12-24 16:22:49.197	ERROR		[JazzAsyncRequest] HTTP error {
+  operation: 'INPUT_PROOF',
+  jobId: '341e0320-bfe0-44c8-a870-546958972ede',
+  path: '/v2/input-proof',
+  status: 500,
+  data: {
+    label: 'internal_server_error',
+    message: 'Transaction failed: server returned an error response: error code -32000: insufficient funds for gas * price + value: balance 3050352595965, tx cost 206044650000000, overshot 202994297404035'
+  },
+  headers: Object [AxiosHeaders] {
+    server: 'nginx/1.18.0 (Ubuntu)',
+    date: 'Thu, 24 Dec 2026 16:22:49 GMT',
+    'content-type': 'application/json',
+    'content-length': '315',
+    connection: 'keep-alive',
+    'access-control-allow-methods': 'GET, POST, PUT, PATCH, DELETE, OPTIONS',
+    vary: 'Origin, Access-Control-Request-Headers'
+  }
+}
+5.4s service: {"status":"get_error","error":"Request failed with status code 500","operation":"INPUT_PROOF","jobId":"341e0320-bfe0-44c8-a870-546958972ede","elapsed":1649}
+2026-12-24 16:22:49.199	ERROR		[tryGetLoop] Failed - non-retryable error: Request failed with status code 500
+2026-12-24 16:22:49.201	INFO		[FheTransformSDK.emitEvent] Event emitted {
+  type: 'encrypt:error',
+  error: {
+    name: 'FheError',
+    code: 'INTERNAL',
+    message: '[tryGetLoop] Request...on": "INPUT_PROOF"\n} (141)',
+    messageKey: 'errors.internal',
+    retryable: false,
+    docsUrl: 'https://docs.fhetransform.io/errors#INTERNAL',
+    httpStatus: 500,
+    timestamp: '2026-12-24T16:22:49.200Z',
+    cause: {
+      message: 'Request failed with status code 500',
+      name: 'AxiosError'
+    }
+  },
+  durationMs: 5335,
+  dappAddress: '0xE20ec1de209D3E126e8396730F4D306012A889A0',
+  timestamp: 1798129369201
+}
+5.4s encrypt:error 5335 ms
+5.4s RESULT: failed
+[FheError] code=INTERNAL [tryGetLoop] Request failed with status code 500
+Context: {
+  "jobId": "341e0320-bfe0-44c8-a870-546958972ede",
+  "operation": "INPUT_PROOF"
+}
+  [AxiosError] code=ERR_BAD_RESPONSE Request failed with status code 500

@@ -1,0 +1,15 @@
+1,2	primus zktls in:name,description,readme
+1,2,3	zktls in:name,description pushed:>2026-06-01
+1	primuslabs in:readme
+1	inflation fhevm in:readme
+1	"consumer price index" fhe in:readme
+1	indexation confidential fhe in:readme
+3	primus zktls in:name,description,readme
+1	rent CPI fhe in:readme
+1	salary inflation confidential fhe in:readme
+1	"escalation clause" smart contract in:readme
+1	"rent increase" smart contract in:readme
+1	CPI rent blockchain in:readme
+1	"index-linked" confidential in:readme
+1	"cost of living" fhe in:readme
+1	bls.gov smart contract in:readme

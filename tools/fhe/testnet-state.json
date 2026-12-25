@@ -1,0 +1,77 @@
+{
+  "steps": {
+    "deploy verifier": {
+      "ok": true,
+      "tx": "0x3bd56be1aaac31fd8ce97be10d0d4f0adeea38c2c537a508ebeb3924db40cdc2",
+      "block": 150414440,
+      "gasUsed": "382741",
+      "feeWei": "38274100000000",
+      "seconds": 5.4,
+      "address": "0x5Fa92073bF5F53D8c06a9D09720D79408e8eDe79"
+    },
+    "deploy registry": {
+      "ok": true,
+      "tx": "0x39299a15b609755f078b5971875f15284dad41cd56922d0fb2f53c81dabfd403",
+      "block": 150414453,
+      "gasUsed": "2089943",
+      "feeWei": "208994300000000",
+      "seconds": 5.5,
+      "address": "0xAA714b5044C056efc6Eabf4ad1D3C262CFCEAFfC"
+    },
+    "deploy clause": {
+      "ok": true,
+      "tx": "0xe55aea6624e38e90be8905c78d4215028cdc93ce13952fb3fd2cb8d0021b1e5f",
+      "block": 150414466,
+      "gasUsed": "3182810",
+      "feeWei": "318281000000000",
+      "seconds": 9.9,
+      "address": "0xc919fBa2E75A46653cfaE86DFc98158DB6fc322b"
+    },
+    "deploy token": {
+      "ok": true,
+      "tx": "0x14afe773fdfec244a6d70aae66ea7dab7e5aeeae708982abf275133bfb204290",
+      "block": 150414487,
+      "gasUsed": "894301",
+      "feeWei": "89430100000000",
+      "seconds": 5.4,
+      "address": "0x2f132A5bc682604c87e74b104934B145282B4EC8"
+    },
+    "landlord offers": {
+      "ok": true,
+      "tx": "0x7c96bffbbb68fde7151f18cd659c623412f6ea3e91e47f981bdcd989169dfa90",
+      "block": 150414533,
+      "gasUsed": "655857",
+      "feeWei": "65585700000000",
+      "seconds": 20.6
+    },
+    "tenant reads the amount before signing": {
+      "ok": true,
+      "matchesPlainMaths": true,
+      "request": "0x3e18fbe76c53c1892954dde4987c66387f77c34d06da7dec14cd31f1e7f85f70",
+      "seconds": 6.8
+    }
+  },
+  "landlord": "0x5bdCDE0eC1F8da8ff35634cA617BD3a15f3B1Dff",
+  "tenant": "0x2819B8cb3f64c5FdCDB6006Effb5b6EF729f2CeA",
+  "startedAt": "2026-12-24T21:21:28.232Z",
+  "asked": {
+    "landlord offers": {
+      "tx": "0xe6e6dbce2451e2334844f0c9504bdfce017530ce2767a29c24e7818aff963e4b"
+    },
+    "tenant reads the amount before signing": {
+      "tx": "0x3e18fbe76c53c1892954dde4987c66387f77c34d06da7dec14cd31f1e7f85f70"
+    }
+  },
+  "primus": [
+    {
+      "what": "request sent",
+      "tx": "0xe6e6dbce2451e2334844f0c9504bdfce017530ce2767a29c24e7818aff963e4b"
+    },
+    {
+      "what": "vouched for",
+      "tx": "0xbec4a4f35e5f942131330b760f3d500ad3017362ec0eed23b9826221422c7073"
+    }
+  ],
+  "dueAt": 1798147748,
+  "id": "1"
+}

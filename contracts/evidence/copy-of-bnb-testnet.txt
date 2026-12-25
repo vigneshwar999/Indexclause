@@ -1,0 +1,16 @@
+No files changed, compilation skipped
+
+Ran 5 tests for test/fork/LivePrimus.t.sol:LivePrimusTest
+[PASS] test_addressesAndVersionMatchTheLiveContracts() (gas: 198592)
+[PASS] test_ourQuoteIsExactlyWhatPrimusNeeds() (gas: 875918)
+[PASS] test_ourVerifierHashesLikePrimusDeployedOne() (gas: 108691)
+[PASS] test_theLiveCheckRefusesAFakeEncryptedAmount() (gas: 374759)
+[PASS] test_wholeStoryOnPrimusRealContracts() (gas: 3685131)
+Logs:
+  gas propose: 680826
+  gas adjust: 543297
+  gas pay: 775157
+
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 19.10s (34.48s CPU time)
+
+Ran 1 test suite in 19.53s (19.10s CPU time): 5 tests passed, 0 failed, 0 skipped (5 total tests)
